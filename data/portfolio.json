@@ -1,23 +1,8 @@
 {
  "mode": "sim",
  "start_capital": 500.0,
- "cash": 391.5465284,
- "positions": [
-  {
-   "symbol": "AMBA",
-   "qty": 3,
-   "entry_price": 27.8533,
-   "entry_ts": "2026-11-25T20:25:05+00:00",
-   "entry_stage": "EARLY",
-   "entry_score": 69,
-   "stop": 23.6753,
-   "target": 36.2093,
-   "last_price": 35.24,
-   "pnl_pct": 26.52,
-   "pnl": 22.16,
-   "high_water": 35.68
-  }
- ],
+ "cash": 501.20047669999997,
+ "positions": [],
  "closed": [
   {
    "symbol": "CAST",
@@ -252,6 +237,19 @@
    "pnl_pct": -15.6,
    "entry_stage": "EARLY",
    "entry_score": 51
+  },
+  {
+   "symbol": "AMBA",
+   "qty": 3,
+   "entry_price": 27.8533,
+   "entry_ts": "2026-11-25T20:25:05+00:00",
+   "exit_price": 36.5513,
+   "exit_ts": "2026-11-30T23:59:13+00:00",
+   "reason": "target hit 31.6%",
+   "pnl": 26.09,
+   "pnl_pct": 31.23,
+   "entry_stage": "EARLY",
+   "entry_score": 69
   }
  ],
  "equity": [
@@ -1670,6 +1668,10 @@
   [
    "2026-11-29T20:09:35+00:00",
    497.27
+  ],
+  [
+   "2026-11-30T23:59:13+00:00",
+   501.2
   ]
  ],
  "day_trades": [
@@ -1838,21 +1840,25 @@
   {
    "ts": "2026-11-25T20:25:05+00:00",
    "msg": "BUY  AMBA x3 @ 27.8533 (score 69, relvol 6.1x)"
+  },
+  {
+   "ts": "2026-11-30T23:59:17+00:00",
+   "msg": "SELL AMBA x3 @ 36.5513 (target hit 31.6%) -> +26.09"
   }
  ],
  "summary": {
   "mode": "sim",
   "start_capital": 500.0,
-  "equity": 497.27,
-  "total_return_pct": -0.55,
-  "cash": 391.55,
-  "open_positions": 1,
-  "trades_closed": 18,
-  "win_rate": 38.9,
+  "equity": 501.2,
+  "total_return_pct": 0.24,
+  "cash": 501.2,
+  "open_positions": 0,
+  "trades_closed": 19,
+  "win_rate": 42.1,
   "median_trade_pct": -0.6,
   "best_pct": 36.12,
   "worst_pct": -42.01,
-  "total_pnl": -24.86,
+  "total_pnl": 1.23,
   "exit_reasons": {
    "hype rolled over (FADING)": 7,
    "time stop": 6,
@@ -1860,7 +1866,8 @@
    "hype rolled over (PEAKING)": 1,
    "target hit 36.5%": 1,
    "stop loss -39.0%": 1,
-   "stop loss -15.0%": 1
+   "stop loss -15.0%": 1,
+   "target hit 31.6%": 1
   },
   "day_trades_5d": 0
  }
