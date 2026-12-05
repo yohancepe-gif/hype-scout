@@ -1,204 +1,66 @@
 {
- "generated": "2026-12-05T02:20:32+00:00",
+ "generated": "2026-12-05T20:05:13+00:00",
  "universe_size": 5750,
  "sources": {
-  "apewisdom": 380,
+  "apewisdom": 367,
   "reddit_live": 0,
-  "fourchan": 24
+  "fourchan": 13
  },
- "considered": 37,
+ "considered": 27,
  "candidates": [
   {
-   "symbol": "BYND",
-   "name": "Beyond Meat Inc.",
-   "exchange": "NASDAQ",
-   "sector": "Consumer Staples",
-   "price": 6.4923,
-   "pct_change": 5.05,
-   "volume": 1971604,
-   "dollar_volume": 12800244,
-   "market_cap": 121767852,
-   "mentions": 32,
-   "mentions_24h_ago": 2,
+   "symbol": "ECC",
+   "name": "Eagle Point Credit Company Common Share of Beneficial Interest",
+   "exchange": "NYSE",
+   "sector": "Finance",
+   "price": 2.73,
+   "pct_change": 3.41,
+   "volume": 797940,
+   "dollar_volume": 2178376,
+   "market_cap": 165608691,
+   "mentions": 31,
+   "mentions_24h_ago": 3,
    "in_apewisdom": true,
-   "upvotes": 49,
-   "accel": 5.3,
-   "rank": 20,
-   "rank_jump": 121,
+   "upvotes": 67,
+   "accel": 4.5,
+   "rank": 9,
+   "rank_jump": 53,
    "live_mentions": 0,
    "sources": {
-    "wallstreetbets": 27,
-    "Shortsqueeze": 3
+    "wallstreetbets": 25,
+    "stocks": 2,
+    "StockMarket": 2,
+    "4chan": 3
    },
-   "source_count": 2,
+   "source_count": 4,
    "posts": [],
-   "first_seen": "2026-11-25T20:24:23+00:00",
-   "first_price": 3.75,
-   "pct_since_first_seen": 73.1,
-   "shares_per_100": 15.4,
-   "rel_volume": 1.4,
-   "high_30d": 7.38,
-   "hype_score": 51,
-   "stage": "RUNNING",
-   "stage_note": "Hype and price climbing together, +73% so far. You are not early, but the crowd is still arriving.",
+   "first_seen": "2026-11-30T23:57:40+00:00",
+   "first_price": 2.56,
+   "pct_since_first_seen": 6.6,
+   "shares_per_100": 36.63,
+   "rel_volume": 0.5,
+   "high_30d": 2.75,
+   "hype_score": 47,
+   "stage": "TALK",
+   "stage_note": "Mentions 4x but volume is normal (0.5x). People are posting, nobody is buying. This is the most common false alarm on this list.",
    "off_mention_peak": 0.0,
-   "peak_mentions": 32,
+   "peak_mentions": 31,
    "series": [
     [
-     "11-25T20:24",
-     13
-    ],
-    [
-     "11-26T03:25",
-     17
+     "11-30T23:57",
+     14
     ],
     [
      "12-03T13:10",
-     13
-    ],
-    [
-     "12-04T19:38",
-     19
-    ],
-    [
-     "12-05T02:20",
-     32
-    ]
-   ],
-   "flags": []
-  },
-  {
-   "symbol": "ORCL",
-   "name": "Oracle Corporation",
-   "exchange": "NYSE",
-   "sector": "Technology",
-   "price": 107.68,
-   "pct_change": 0.46,
-   "volume": 26880680,
-   "dollar_volume": 2894511622,
-   "market_cap": 325595892480,
-   "mentions": 63,
-   "mentions_24h_ago": 5,
-   "in_apewisdom": true,
-   "upvotes": 145,
-   "accel": 6.8,
-   "rank": 9,
-   "rank_jump": 76,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 59,
-    "stocks": 3,
-    "4chan": 4
-   },
-   "source_count": 3,
-   "posts": [],
-   "first_seen": "2026-08-13T00:09:09+00:00",
-   "first_price": 153.28,
-   "pct_since_first_seen": -29.7,
-   "shares_per_100": 0.93,
-   "rel_volume": 0.7,
-   "high_30d": 144.54,
-   "hype_score": 53,
-   "stage": "FADING",
-   "stage_note": "Mentions are 78% off their peak of 286. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -78.0,
-   "peak_mentions": 286,
-   "series": [
-    [
-     "10-30T16:57",
-     11
-    ],
-    [
-     "11-02T20:40",
-     17
-    ],
-    [
-     "11-03T02:49",
-     19
-    ],
-    [
-     "11-03T18:17",
-     12
-    ],
-    [
-     "11-05T18:35",
-     15
-    ],
-    [
-     "11-06T17:51",
-     31
-    ],
-    [
-     "11-06T22:53",
-     50
-    ],
-    [
-     "11-07T02:37",
-     53
-    ],
-    [
-     "11-07T17:37",
-     49
-    ],
-    [
-     "11-11T18:29",
-     18
-    ],
-    [
-     "11-12T01:23",
-     19
-    ],
-    [
-     "11-17T03:32",
-     12
-    ],
-    [
-     "11-20T19:00",
-     31
-    ],
-    [
-     "11-21T00:45",
-     28
-    ],
-    [
-     "11-21T18:53",
-     13
-    ],
-    [
-     "11-22T00:10",
-     14
-    ],
-    [
-     "11-22T19:14",
-     13
-    ],
-    [
-     "11-23T00:38",
-     12
-    ],
-    [
-     "11-25T20:24",
-     14
-    ],
-    [
-     "11-26T03:25",
-     11
-    ],
-    [
-     "12-02T08:34",
-     14
+     10
     ],
     [
      "12-04T08:28",
-     12
+     20
     ],
     [
-     "12-04T19:38",
-     49
-    ],
-    [
-     "12-05T02:20",
-     63
+     "12-05T20:05",
+     31
     ]
    ],
    "flags": [
@@ -207,15 +69,7 @@
      "level": "high"
     },
     {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "$100 buys 0.93 shares - needs a broker that does fractionals",
-     "level": "med"
-    },
-    {
-     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
+     "text": "Showing up on 4 separate boards at once - either real news or a coordinated push",
      "level": "med"
     }
    ]
@@ -230,16 +84,16 @@
    "volume": 6511977,
    "dollar_volume": 28229420,
    "market_cap": 1206986516,
-   "mentions": 18,
-   "mentions_24h_ago": 1,
+   "mentions": 20,
+   "mentions_24h_ago": 5,
    "in_apewisdom": true,
-   "upvotes": 88,
-   "accel": 3.8,
-   "rank": 32,
-   "rank_jump": 782,
+   "upvotes": 247,
+   "accel": 2.5,
+   "rank": 17,
+   "rank_jump": 133,
    "live_mentions": 0,
    "sources": {
-    "wallstreetbets": 18,
+    "wallstreetbets": 20,
     "stocks": 1,
     "Shortsqueeze": 1,
     "wallstreetbetsELITE": 1,
@@ -256,16 +110,12 @@
    "shares_per_100": 23.07,
    "rel_volume": 0.9,
    "high_30d": 6.61,
-   "hype_score": 48,
+   "hype_score": 43,
    "stage": "FADING",
-   "stage_note": "Mentions are 65% off their peak of 52. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -65.4,
+   "stage_note": "Mentions are 62% off their peak of 52. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -61.5,
    "peak_mentions": 52,
    "series": [
-    [
-     "11-04T18:30",
-     12
-    ],
     [
      "11-05T00:13",
      12
@@ -357,11 +207,159 @@
     [
      "12-05T02:20",
      18
+    ],
+    [
+     "12-05T20:05",
+     20
     ]
    ],
    "flags": [
     {
-     "text": "Loud on Reddit but volume is normal - talk without buying",
+     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
+     "level": "high"
+    },
+    {
+     "text": "Showing up on 8 separate boards at once - either real news or a coordinated push",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "CIA",
+   "name": "Citizens Inc. Class A ($1.00 Par)",
+   "exchange": "NYSE",
+   "sector": "Finance",
+   "price": 3.22,
+   "pct_change": -1.23,
+   "volume": 164753,
+   "dollar_volume": 530504,
+   "market_cap": 163269347,
+   "mentions": 10,
+   "mentions_24h_ago": 4,
+   "in_apewisdom": true,
+   "upvotes": 20,
+   "accel": 1.7,
+   "rank": 40,
+   "rank_jump": 56,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 8,
+    "stocks": 1,
+    "pennystocks": 1,
+    "wallstreetbetsELITE": 1,
+    "StockMarket": 1,
+    "investing": 1
+   },
+   "source_count": 6,
+   "posts": [],
+   "first_seen": "2026-11-07T17:37:03+00:00",
+   "first_price": 4.125,
+   "pct_since_first_seen": -21.9,
+   "shares_per_100": 31.06,
+   "rel_volume": 1.1,
+   "high_30d": 4.38,
+   "hype_score": 39,
+   "stage": "FADING",
+   "stage_note": "Mentions are 82% off their peak of 55. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -81.8,
+   "peak_mentions": 55,
+   "series": [
+    [
+     "11-07T17:37",
+     10
+    ],
+    [
+     "11-07T23:30",
+     16
+    ],
+    [
+     "11-09T21:20",
+     55
+    ],
+    [
+     "11-10T03:59",
+     38
+    ],
+    [
+     "11-10T18:30",
+     26
+    ],
+    [
+     "11-10T23:56",
+     20
+    ],
+    [
+     "11-13T18:26",
+     41
+    ],
+    [
+     "11-14T00:15",
+     47
+    ],
+    [
+     "11-14T17:47",
+     28
+    ],
+    [
+     "11-14T23:44",
+     21
+    ],
+    [
+     "11-15T18:38",
+     25
+    ],
+    [
+     "11-15T23:51",
+     29
+    ],
+    [
+     "11-16T20:52",
+     20
+    ],
+    [
+     "11-17T03:32",
+     14
+    ],
+    [
+     "11-17T19:40",
+     19
+    ],
+    [
+     "11-18T02:14",
+     18
+    ],
+    [
+     "11-23T22:29",
+     48
+    ],
+    [
+     "11-24T06:51",
+     47
+    ],
+    [
+     "11-24T21:01",
+     36
+    ],
+    [
+     "11-25T04:48",
+     37
+    ],
+    [
+     "11-26T20:01",
+     12
+    ],
+    [
+     "12-05T02:20",
+     11
+    ],
+    [
+     "12-05T20:05",
+     10
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Thin - under $2M traded today, easy to get stuck in",
      "level": "high"
     },
     {
@@ -369,7 +367,597 @@
      "level": "high"
     },
     {
+     "text": "Showing up on 6 separate boards at once - either real news or a coordinated push",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "SMCI",
+   "name": "Super Micro Computer Inc.",
+   "exchange": "NASDAQ",
+   "sector": "Technology",
+   "price": 25.94,
+   "pct_change": 1.41,
+   "volume": 36277374,
+   "dollar_volume": 941035081,
+   "market_cap": 17100357900,
+   "mentions": 26,
+   "mentions_24h_ago": 7,
+   "in_apewisdom": true,
+   "upvotes": 155,
+   "accel": 2.6,
+   "rank": 10,
+   "rank_jump": 82,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 26,
+    "Shortsqueeze": 1,
+    "options": 1
+   },
+   "source_count": 3,
+   "posts": [],
+   "first_seen": "2026-08-12T01:07:52+00:00",
+   "first_price": 31.6,
+   "pct_since_first_seen": -17.9,
+   "shares_per_100": 3.86,
+   "rel_volume": 0.8,
+   "high_30d": 35.81,
+   "hype_score": 37,
+   "stage": "FADING",
+   "stage_note": "Mentions are 82% off their peak of 146. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -82.2,
+   "peak_mentions": 146,
+   "series": [
+    [
+     "11-08T23:29",
+     14
+    ],
+    [
+     "11-09T21:20",
+     42
+    ],
+    [
+     "11-10T03:59",
+     33
+    ],
+    [
+     "11-10T18:30",
+     19
+    ],
+    [
+     "11-10T23:56",
+     17
+    ],
+    [
+     "11-11T18:29",
+     15
+    ],
+    [
+     "11-12T01:23",
+     11
+    ],
+    [
+     "11-12T18:44",
+     52
+    ],
+    [
+     "11-12T23:59",
+     66
+    ],
+    [
+     "11-13T18:26",
+     34
+    ],
+    [
+     "11-14T00:15",
+     15
+    ],
+    [
+     "11-14T17:47",
+     14
+    ],
+    [
+     "11-14T23:44",
+     14
+    ],
+    [
+     "11-15T18:38",
+     11
+    ],
+    [
+     "11-15T23:51",
+     11
+    ],
+    [
+     "11-18T19:16",
+     13
+    ],
+    [
+     "11-19T01:47",
+     10
+    ],
+    [
+     "11-21T00:45",
+     17
+    ],
+    [
+     "11-21T18:53",
+     14
+    ],
+    [
+     "11-22T19:14",
+     15
+    ],
+    [
+     "11-23T00:38",
+     13
+    ],
+    [
+     "12-04T08:28",
+     10
+    ],
+    [
+     "12-05T02:20",
+     24
+    ],
+    [
+     "12-05T20:05",
+     26
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
+     "level": "high"
+    }
+   ]
+  },
+  {
+   "symbol": "DC",
+   "name": "Dakota Gold Corp.",
+   "exchange": "AMEX",
+   "sector": "Basic Materials",
+   "price": 4.105,
+   "pct_change": 1.61,
+   "volume": 2003314,
+   "dollar_volume": 8223603,
+   "market_cap": 550881891,
+   "mentions": 15,
+   "mentions_24h_ago": 9,
+   "in_apewisdom": true,
+   "upvotes": 125,
+   "accel": 1.4,
+   "rank": 23,
+   "rank_jump": 32,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 15,
+    "stocks": 1,
+    "pennystocks": 1,
+    "options": 1,
+    "wallstreetbetsELITE": 1,
+    "StockMarket": 1,
+    "investing": 1,
+    "4chan": 1
+   },
+   "source_count": 8,
+   "posts": [],
+   "first_seen": "2026-10-09T17:22:52+00:00",
+   "first_price": 5.91,
+   "pct_since_first_seen": -30.5,
+   "shares_per_100": 24.36,
+   "rel_volume": 1.4,
+   "high_30d": 6.45,
+   "hype_score": 35,
+   "stage": "FADING",
+   "stage_note": "Mentions are 75% off their peak of 60. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -75.0,
+   "peak_mentions": 60,
+   "series": [
+    [
+     "11-06T22:53",
+     36
+    ],
+    [
+     "11-07T02:37",
+     27
+    ],
+    [
+     "11-07T17:37",
+     10
+    ],
+    [
+     "11-11T18:29",
+     12
+    ],
+    [
+     "11-12T01:23",
+     11
+    ],
+    [
+     "11-12T18:44",
+     14
+    ],
+    [
+     "11-12T23:59",
+     15
+    ],
+    [
+     "11-13T18:26",
+     14
+    ],
+    [
+     "11-14T00:15",
+     16
+    ],
+    [
+     "11-14T17:47",
+     18
+    ],
+    [
+     "11-14T23:44",
+     18
+    ],
+    [
+     "11-15T18:38",
+     16
+    ],
+    [
+     "11-15T23:51",
+     14
+    ],
+    [
+     "11-16T20:52",
+     15
+    ],
+    [
+     "11-17T03:32",
+     25
+    ],
+    [
+     "11-17T19:40",
+     27
+    ],
+    [
+     "11-18T02:14",
+     20
+    ],
+    [
+     "11-18T19:16",
+     10
+    ],
+    [
+     "11-21T00:45",
+     16
+    ],
+    [
+     "11-21T18:53",
+     28
+    ],
+    [
+     "11-22T00:10",
+     22
+    ],
+    [
+     "12-02T08:34",
+     22
+    ],
+    [
+     "12-04T08:28",
+     13
+    ],
+    [
+     "12-05T20:05",
+     15
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
+     "level": "high"
+    },
+    {
      "text": "Showing up on 8 separate boards at once - either real news or a coordinated push",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "RDDT",
+   "name": "Reddit Inc. Class A",
+   "exchange": "NYSE",
+   "sector": "Technology",
+   "price": 97.585,
+   "pct_change": 0.42,
+   "volume": 2679024,
+   "dollar_volume": 261432557,
+   "market_cap": 18843051740,
+   "mentions": 21,
+   "mentions_24h_ago": 15,
+   "in_apewisdom": true,
+   "upvotes": 26,
+   "accel": 1.3,
+   "rank": 15,
+   "rank_jump": 83,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 21,
+    "stocks": 1,
+    "pennystocks": 1,
+    "Shortsqueeze": 1,
+    "options": 1,
+    "wallstreetbetsELITE": 1,
+    "StockMarket": 1,
+    "investing": 1,
+    "4chan": 1
+   },
+   "source_count": 9,
+   "posts": [],
+   "first_seen": "2026-08-12T01:07:52+00:00",
+   "first_price": 156.19,
+   "pct_since_first_seen": -37.5,
+   "shares_per_100": 1.02,
+   "rel_volume": 0.4,
+   "high_30d": 150.26,
+   "hype_score": 33,
+   "stage": "FADING",
+   "stage_note": "Mentions are 95% off their peak of 419. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -95.0,
+   "peak_mentions": 419,
+   "series": [
+    [
+     "11-16T20:52",
+     20
+    ],
+    [
+     "11-17T03:32",
+     29
+    ],
+    [
+     "11-17T19:40",
+     33
+    ],
+    [
+     "11-18T02:14",
+     32
+    ],
+    [
+     "11-18T19:16",
+     16
+    ],
+    [
+     "11-19T01:47",
+     14
+    ],
+    [
+     "11-19T19:25",
+     17
+    ],
+    [
+     "11-20T01:42",
+     18
+    ],
+    [
+     "11-20T19:00",
+     30
+    ],
+    [
+     "11-21T00:45",
+     28
+    ],
+    [
+     "11-21T18:53",
+     13
+    ],
+    [
+     "11-23T00:38",
+     14
+    ],
+    [
+     "11-23T22:29",
+     14
+    ],
+    [
+     "11-24T21:01",
+     12
+    ],
+    [
+     "11-25T04:48",
+     14
+    ],
+    [
+     "11-25T20:24",
+     16
+    ],
+    [
+     "11-26T03:25",
+     15
+    ],
+    [
+     "11-26T20:01",
+     11
+    ],
+    [
+     "11-30T23:57",
+     16
+    ],
+    [
+     "12-02T08:34",
+     17
+    ],
+    [
+     "12-03T13:10",
+     11
+    ],
+    [
+     "12-04T19:38",
+     14
+    ],
+    [
+     "12-05T02:20",
+     27
+    ],
+    [
+     "12-05T20:05",
+     21
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
+     "level": "high"
+    },
+    {
+     "text": "Showing up on 9 separate boards at once - either real news or a coordinated push",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "IP",
+   "name": "International Paper Company",
+   "exchange": "NYSE",
+   "sector": "Basic Materials",
+   "price": 32.17,
+   "pct_change": 2.78,
+   "volume": 7568741,
+   "dollar_volume": 243486397,
+   "market_cap": 17037313712,
+   "mentions": 12,
+   "mentions_24h_ago": 6,
+   "in_apewisdom": true,
+   "upvotes": 4,
+   "accel": 1.5,
+   "rank": 33,
+   "rank_jump": 43,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 11,
+    "Shortsqueeze": 1,
+    "options": 1,
+    "wallstreetbetsELITE": 1,
+    "SPACs": 1,
+    "4chan": 2
+   },
+   "source_count": 6,
+   "posts": [],
+   "first_seen": "2026-08-16T13:44:39+00:00",
+   "first_price": 40.74,
+   "pct_since_first_seen": -21.0,
+   "shares_per_100": 3.11,
+   "rel_volume": 1.1,
+   "high_30d": 36.64,
+   "hype_score": 33,
+   "stage": "FADING",
+   "stage_note": "Mentions are 69% off their peak of 39. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -69.2,
+   "peak_mentions": 39,
+   "series": [
+    [
+     "11-12T23:59",
+     39
+    ],
+    [
+     "11-13T18:26",
+     22
+    ],
+    [
+     "11-14T00:15",
+     20
+    ],
+    [
+     "11-14T17:47",
+     15
+    ],
+    [
+     "11-14T23:44",
+     11
+    ],
+    [
+     "11-16T20:52",
+     15
+    ],
+    [
+     "11-17T03:32",
+     18
+    ],
+    [
+     "11-17T19:40",
+     14
+    ],
+    [
+     "11-18T02:14",
+     12
+    ],
+    [
+     "11-18T19:16",
+     13
+    ],
+    [
+     "11-19T01:47",
+     17
+    ],
+    [
+     "11-19T19:25",
+     22
+    ],
+    [
+     "11-20T01:42",
+     21
+    ],
+    [
+     "11-20T19:00",
+     17
+    ],
+    [
+     "11-21T00:45",
+     18
+    ],
+    [
+     "11-21T18:53",
+     14
+    ],
+    [
+     "11-22T19:14",
+     11
+    ],
+    [
+     "11-23T00:38",
+     16
+    ],
+    [
+     "11-23T22:29",
+     17
+    ],
+    [
+     "11-24T06:51",
+     16
+    ],
+    [
+     "11-24T21:01",
+     10
+    ],
+    [
+     "11-26T03:25",
+     10
+    ],
+    [
+     "12-05T02:20",
+     10
+    ],
+    [
+     "12-05T20:05",
+     12
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
+     "level": "high"
+    },
+    {
+     "text": "Showing up on 6 separate boards at once - either real news or a coordinated push",
      "level": "med"
     }
    ]
@@ -384,16 +972,16 @@
    "volume": 11929367,
    "dollar_volume": 362175582,
    "market_cap": 12144830832,
-   "mentions": 16,
-   "mentions_24h_ago": 7,
+   "mentions": 17,
+   "mentions_24h_ago": 9,
    "in_apewisdom": true,
-   "upvotes": 23,
-   "accel": 1.8,
-   "rank": 36,
-   "rank_jump": 58,
+   "upvotes": 22,
+   "accel": 1.6,
+   "rank": 19,
+   "rank_jump": 35,
    "live_mentions": 0,
    "sources": {
-    "wallstreetbets": 16,
+    "wallstreetbets": 17,
     "stocks": 1,
     "pennystocks": 1,
     "Shortsqueeze": 1,
@@ -411,16 +999,12 @@
    "shares_per_100": 3.29,
    "rel_volume": 0.6,
    "high_30d": 43.07,
-   "hype_score": 35,
+   "hype_score": 29,
    "stage": "FADING",
    "stage_note": "Mentions are 95% off their peak of 319. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -95.0,
+   "off_mention_peak": -94.7,
    "peak_mentions": 319,
    "series": [
-    [
-     "11-14T23:44",
-     15
-    ],
     [
      "11-15T18:38",
      12
@@ -512,6 +1096,10 @@
     [
      "12-05T02:20",
      16
+    ],
+    [
+     "12-05T20:05",
+     17
     ]
    ],
    "flags": [
@@ -526,153 +1114,6 @@
    ]
   },
   {
-   "symbol": "CC",
-   "name": "Chemours Company (The)",
-   "exchange": "NYSE",
-   "sector": "Industrials",
-   "price": 12.37,
-   "pct_change": 4.92,
-   "volume": 2107568,
-   "dollar_volume": 26070616,
-   "market_cap": 1862111629,
-   "mentions": 10,
-   "mentions_24h_ago": 14,
-   "in_apewisdom": true,
-   "upvotes": 28,
-   "accel": 0.8,
-   "rank": 59,
-   "rank_jump": 44,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 10,
-    "Shortsqueeze": 1,
-    "options": 1,
-    "wallstreetbetsELITE": 1,
-    "SPACs": 1
-   },
-   "source_count": 5,
-   "posts": [],
-   "first_seen": "2026-08-12T14:42:32+00:00",
-   "first_price": 15.38,
-   "pct_since_first_seen": -19.6,
-   "shares_per_100": 8.08,
-   "rel_volume": 0.8,
-   "high_30d": 13.79,
-   "hype_score": 32,
-   "stage": "FADING",
-   "stage_note": "Mentions are 62% off their peak of 26. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -61.5,
-   "peak_mentions": 26,
-   "series": [
-    [
-     "10-08T17:47",
-     18
-    ],
-    [
-     "10-08T23:07",
-     15
-    ],
-    [
-     "10-13T02:28",
-     10
-    ],
-    [
-     "10-15T15:31",
-     10
-    ],
-    [
-     "10-16T22:41",
-     10
-    ],
-    [
-     "10-17T01:10",
-     10
-    ],
-    [
-     "10-17T15:14",
-     14
-    ],
-    [
-     "10-21T15:52",
-     14
-    ],
-    [
-     "10-21T19:58",
-     14
-    ],
-    [
-     "10-29T17:21",
-     11
-    ],
-    [
-     "10-30T21:25",
-     10
-    ],
-    [
-     "11-10T03:59",
-     12
-    ],
-    [
-     "11-10T18:30",
-     11
-    ],
-    [
-     "11-10T23:56",
-     10
-    ],
-    [
-     "11-15T18:38",
-     10
-    ],
-    [
-     "11-17T03:32",
-     10
-    ],
-    [
-     "11-19T19:25",
-     11
-    ],
-    [
-     "11-20T01:42",
-     10
-    ],
-    [
-     "11-20T19:00",
-     13
-    ],
-    [
-     "11-21T00:45",
-     12
-    ],
-    [
-     "11-28T19:43",
-     10
-    ],
-    [
-     "12-04T08:28",
-     16
-    ],
-    [
-     "12-04T19:38",
-     20
-    ],
-    [
-     "12-05T02:20",
-     10
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "Showing up on 5 separate boards at once - either real news or a coordinated push",
-     "level": "med"
-    }
-   ]
-  },
-  {
    "symbol": "NVDA",
    "name": "NVIDIA Corporation",
    "exchange": "NASDAQ",
@@ -682,26 +1123,25 @@
    "volume": 265504114,
    "dollar_volume": 39950404033,
    "market_cap": 3626327000000,
-   "mentions": 1087,
-   "mentions_24h_ago": 710,
+   "mentions": 579,
+   "mentions_24h_ago": 815,
    "in_apewisdom": true,
-   "upvotes": 4126,
-   "accel": 1.5,
+   "upvotes": 14636,
+   "accel": 0.7,
    "rank": 1,
    "rank_jump": 0,
    "live_mentions": 0,
    "sources": {
-    "wallstreetbets": 1032,
-    "stocks": 32,
+    "wallstreetbets": 541,
+    "stocks": 25,
     "Shortsqueeze": 1,
-    "options": 2,
+    "options": 1,
     "wallstreetbetsELITE": 1,
     "SPACs": 1,
     "StockMarket": 3,
-    "investing": 9,
-    "4chan": 24
+    "4chan": 5
    },
-   "source_count": 9,
+   "source_count": 8,
    "posts": [],
    "first_seen": "2026-08-12T01:07:52+00:00",
    "first_price": 217.5,
@@ -709,16 +1149,12 @@
    "shares_per_100": 0.66,
    "rel_volume": 0.9,
    "high_30d": 217.94,
-   "hype_score": 32,
+   "hype_score": 29,
    "stage": "FADING",
-   "stage_note": "Mentions are 67% off their peak of 3255. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -66.6,
+   "stage_note": "Mentions are 82% off their peak of 3255. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -82.2,
    "peak_mentions": 3255,
    "series": [
-    [
-     "11-21T00:45",
-     1552
-    ],
     [
      "11-21T18:53",
      1172
@@ -810,6 +1246,10 @@
     [
      "12-05T02:20",
      1087
+    ],
+    [
+     "12-05T20:05",
+     579
     ]
    ],
    "flags": [
@@ -826,2006 +1266,8 @@
      "level": "med"
     },
     {
-     "text": "Showing up on 9 separate boards at once - either real news or a coordinated push",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "CIA",
-   "name": "Citizens Inc. Class A ($1.00 Par)",
-   "exchange": "NYSE",
-   "sector": "Finance",
-   "price": 3.22,
-   "pct_change": -1.23,
-   "volume": 164753,
-   "dollar_volume": 530504,
-   "market_cap": 163269347,
-   "mentions": 11,
-   "mentions_24h_ago": 7,
-   "in_apewisdom": true,
-   "upvotes": 39,
-   "accel": 1.3,
-   "rank": 48,
-   "rank_jump": 28,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 10,
-    "stocks": 1,
-    "pennystocks": 1,
-    "wallstreetbetsELITE": 1,
-    "StockMarket": 1,
-    "investing": 1,
-    "4chan": 2
-   },
-   "source_count": 7,
-   "posts": [],
-   "first_seen": "2026-11-07T17:37:03+00:00",
-   "first_price": 4.125,
-   "pct_since_first_seen": -21.9,
-   "shares_per_100": 31.06,
-   "rel_volume": 1.1,
-   "high_30d": 4.38,
-   "hype_score": 32,
-   "stage": "FADING",
-   "stage_note": "Mentions are 80% off their peak of 55. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -80.0,
-   "peak_mentions": 55,
-   "series": [
-    [
-     "11-07T17:37",
-     10
-    ],
-    [
-     "11-07T23:30",
-     16
-    ],
-    [
-     "11-09T21:20",
-     55
-    ],
-    [
-     "11-10T03:59",
-     38
-    ],
-    [
-     "11-10T18:30",
-     26
-    ],
-    [
-     "11-10T23:56",
-     20
-    ],
-    [
-     "11-13T18:26",
-     41
-    ],
-    [
-     "11-14T00:15",
-     47
-    ],
-    [
-     "11-14T17:47",
-     28
-    ],
-    [
-     "11-14T23:44",
-     21
-    ],
-    [
-     "11-15T18:38",
-     25
-    ],
-    [
-     "11-15T23:51",
-     29
-    ],
-    [
-     "11-16T20:52",
-     20
-    ],
-    [
-     "11-17T03:32",
-     14
-    ],
-    [
-     "11-17T19:40",
-     19
-    ],
-    [
-     "11-18T02:14",
-     18
-    ],
-    [
-     "11-23T22:29",
-     48
-    ],
-    [
-     "11-24T06:51",
-     47
-    ],
-    [
-     "11-24T21:01",
-     36
-    ],
-    [
-     "11-25T04:48",
-     37
-    ],
-    [
-     "11-26T20:01",
-     12
-    ],
-    [
-     "12-05T02:20",
-     11
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Thin - under $2M traded today, easy to get stuck in",
-     "level": "high"
-    },
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "Showing up on 7 separate boards at once - either real news or a coordinated push",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "RDDT",
-   "name": "Reddit Inc. Class A",
-   "exchange": "NYSE",
-   "sector": "Technology",
-   "price": 97.585,
-   "pct_change": 0.42,
-   "volume": 2679024,
-   "dollar_volume": 261432557,
-   "market_cap": 18843051740,
-   "mentions": 27,
-   "mentions_24h_ago": 10,
-   "in_apewisdom": true,
-   "upvotes": 66,
-   "accel": 2.1,
-   "rank": 21,
-   "rank_jump": 34,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 27,
-    "stocks": 1,
-    "pennystocks": 1,
-    "Shortsqueeze": 1,
-    "options": 1,
-    "wallstreetbetsELITE": 1,
-    "StockMarket": 1,
-    "investing": 1,
-    "4chan": 1
-   },
-   "source_count": 9,
-   "posts": [],
-   "first_seen": "2026-08-12T01:07:52+00:00",
-   "first_price": 156.19,
-   "pct_since_first_seen": -37.5,
-   "shares_per_100": 1.02,
-   "rel_volume": 0.4,
-   "high_30d": 150.26,
-   "hype_score": 31,
-   "stage": "FADING",
-   "stage_note": "Mentions are 94% off their peak of 419. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -93.6,
-   "peak_mentions": 419,
-   "series": [
-    [
-     "11-14T17:47",
-     13
-    ],
-    [
-     "11-16T20:52",
-     20
-    ],
-    [
-     "11-17T03:32",
-     29
-    ],
-    [
-     "11-17T19:40",
-     33
-    ],
-    [
-     "11-18T02:14",
-     32
-    ],
-    [
-     "11-18T19:16",
-     16
-    ],
-    [
-     "11-19T01:47",
-     14
-    ],
-    [
-     "11-19T19:25",
-     17
-    ],
-    [
-     "11-20T01:42",
-     18
-    ],
-    [
-     "11-20T19:00",
-     30
-    ],
-    [
-     "11-21T00:45",
-     28
-    ],
-    [
-     "11-21T18:53",
-     13
-    ],
-    [
-     "11-23T00:38",
-     14
-    ],
-    [
-     "11-23T22:29",
-     14
-    ],
-    [
-     "11-24T21:01",
-     12
-    ],
-    [
-     "11-25T04:48",
-     14
-    ],
-    [
-     "11-25T20:24",
-     16
-    ],
-    [
-     "11-26T03:25",
-     15
-    ],
-    [
-     "11-26T20:01",
-     11
-    ],
-    [
-     "11-30T23:57",
-     16
-    ],
-    [
-     "12-02T08:34",
-     17
-    ],
-    [
-     "12-03T13:10",
-     11
-    ],
-    [
-     "12-04T19:38",
-     14
-    ],
-    [
-     "12-05T02:20",
-     27
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "Showing up on 9 separate boards at once - either real news or a coordinated push",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "HR",
-   "name": "Healthcare Realty Trust Incorporated",
-   "exchange": "NYSE",
-   "sector": "Real Estate",
-   "price": 20.575,
-   "pct_change": 1.11,
-   "volume": 3939032,
-   "dollar_volume": 81045583,
-   "market_cap": 6965458587,
-   "mentions": 11,
-   "mentions_24h_ago": 5,
-   "in_apewisdom": true,
-   "upvotes": 25,
-   "accel": 1.6,
-   "rank": 54,
-   "rank_jump": 50,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 6,
-    "options": 1,
-    "wallstreetbetsELITE": 1
-   },
-   "source_count": 3,
-   "posts": [],
-   "first_seen": "2026-10-14T20:04:02+00:00",
-   "first_price": 17.22,
-   "pct_since_first_seen": 19.5,
-   "shares_per_100": 4.86,
-   "rel_volume": 0.7,
-   "high_30d": 20.58,
-   "hype_score": 30,
-   "stage": "FADING",
-   "stage_note": "Mentions are 93% off their peak of 147. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -92.5,
-   "peak_mentions": 147,
-   "series": [
-    [
-     "11-09T21:20",
-     18
-    ],
-    [
-     "11-12T01:23",
-     50
-    ],
-    [
-     "11-12T18:44",
-     130
-    ],
-    [
-     "11-12T23:59",
-     119
-    ],
-    [
-     "11-13T18:26",
-     76
-    ],
-    [
-     "11-14T00:15",
-     56
-    ],
-    [
-     "11-14T17:47",
-     38
-    ],
-    [
-     "11-14T23:44",
-     35
-    ],
-    [
-     "11-15T18:38",
-     16
-    ],
-    [
-     "11-15T23:51",
-     22
-    ],
-    [
-     "11-16T20:52",
-     34
-    ],
-    [
-     "11-17T03:32",
-     20
-    ],
-    [
-     "11-17T19:40",
-     14
-    ],
-    [
-     "11-18T02:14",
-     21
-    ],
-    [
-     "11-18T19:16",
-     18
-    ],
-    [
-     "11-21T00:45",
-     10
-    ],
-    [
-     "11-21T18:53",
-     11
-    ],
-    [
-     "11-22T00:10",
-     10
-    ],
-    [
-     "11-23T22:29",
-     106
-    ],
-    [
-     "11-24T06:51",
-     147
-    ],
-    [
-     "11-24T21:01",
-     68
-    ],
-    [
-     "11-25T04:48",
-     29
-    ],
-    [
-     "12-02T08:34",
-     10
-    ],
-    [
-     "12-05T02:20",
-     11
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    }
-   ]
-  },
-  {
-   "symbol": "RKLB",
-   "name": "Rocket Lab Corporation",
-   "exchange": "NASDAQ",
-   "sector": "Industrials",
-   "price": 60.12,
-   "pct_change": 2.66,
-   "volume": 11326905,
-   "dollar_volume": 680973528,
-   "market_cap": 37997097410,
-   "mentions": 11,
-   "mentions_24h_ago": 6,
-   "in_apewisdom": true,
-   "upvotes": 24,
-   "accel": 1.5,
-   "rank": 47,
-   "rank_jump": 48,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 11,
-    "stocks": 1,
-    "pennystocks": 1,
-    "Shortsqueeze": 1,
-    "options": 1,
-    "wallstreetbetsELITE": 1,
-    "SPACs": 1,
-    "StockMarket": 1,
-    "investing": 1,
-    "4chan": 1
-   },
-   "source_count": 10,
-   "posts": [],
-   "first_seen": "2026-08-12T01:07:52+00:00",
-   "first_price": 80.01,
-   "pct_since_first_seen": -24.9,
-   "shares_per_100": 1.66,
-   "rel_volume": 0.6,
-   "high_30d": 66.15,
-   "hype_score": 30,
-   "stage": "FADING",
-   "stage_note": "Mentions are 92% off their peak of 143. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -92.3,
-   "peak_mentions": 143,
-   "series": [
-    [
-     "11-02T20:40",
-     11
-    ],
-    [
-     "11-03T02:49",
-     13
-    ],
-    [
-     "11-03T18:17",
-     10
-    ],
-    [
-     "11-06T22:53",
-     30
-    ],
-    [
-     "11-07T02:37",
-     36
-    ],
-    [
-     "11-07T17:37",
-     35
-    ],
-    [
-     "11-07T23:30",
-     21
-    ],
-    [
-     "11-08T23:29",
-     37
-    ],
-    [
-     "11-09T21:20",
-     59
-    ],
-    [
-     "11-10T03:59",
-     106
-    ],
-    [
-     "11-10T18:30",
-     118
-    ],
-    [
-     "11-10T23:56",
-     59
-    ],
-    [
-     "11-11T18:29",
-     45
-    ],
-    [
-     "11-12T01:23",
-     27
-    ],
-    [
-     "11-15T23:51",
-     10
-    ],
-    [
-     "11-17T19:40",
-     10
-    ],
-    [
-     "11-20T19:00",
-     21
-    ],
-    [
-     "11-21T00:45",
-     27
-    ],
-    [
-     "11-21T18:53",
-     12
-    ],
-    [
-     "11-23T22:29",
-     14
-    ],
-    [
-     "11-25T20:24",
-     23
-    ],
-    [
-     "11-26T03:25",
-     25
-    ],
-    [
-     "12-02T08:34",
-     13
-    ],
-    [
-     "12-05T02:20",
-     11
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "Showing up on 10 separate boards at once - either real news or a coordinated push",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "GME",
-   "name": "GameStop Corporation",
-   "exchange": "NYSE",
-   "sector": "Consumer Discretionary",
-   "price": 25.44,
-   "pct_change": -0.97,
-   "volume": 5379558,
-   "dollar_volume": 136855955,
-   "market_cap": 12834505186,
-   "mentions": 16,
-   "mentions_24h_ago": 7,
-   "in_apewisdom": true,
-   "upvotes": 52,
-   "accel": 1.8,
-   "rank": 37,
-   "rank_jump": 21,
-   "live_mentions": 4,
-   "sources": {
-    "wallstreetbets": 16,
-    "pennystocks": 1,
-    "Shortsqueeze": 1,
-    "options": 1,
-    "wallstreetbetsELITE": 1,
-    "StockMarket": 1,
-    "investing": 1,
-    "4chan": 4
-   },
-   "source_count": 8,
-   "posts": [],
-   "first_seen": "2026-08-12T01:07:52+00:00",
-   "first_price": 18.82,
-   "pct_since_first_seen": 35.2,
-   "shares_per_100": 3.93,
-   "rel_volume": 0.8,
-   "high_30d": 27.48,
-   "hype_score": 30,
-   "stage": "FADING",
-   "stage_note": "Mentions are 81% off their peak of 86. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -81.4,
-   "peak_mentions": 86,
-   "series": [
-    [
-     "11-18T02:14",
-     10
-    ],
-    [
-     "11-18T19:16",
-     20
-    ],
-    [
-     "11-19T01:47",
-     27
-    ],
-    [
-     "11-19T19:25",
-     47
-    ],
-    [
-     "11-20T01:42",
-     73
-    ],
-    [
-     "11-20T19:00",
-     86
-    ],
-    [
-     "11-21T00:45",
-     79
-    ],
-    [
-     "11-21T18:53",
-     43
-    ],
-    [
-     "11-22T00:10",
-     24
-    ],
-    [
-     "11-22T19:14",
-     25
-    ],
-    [
-     "11-23T00:38",
-     28
-    ],
-    [
-     "11-23T22:29",
-     30
-    ],
-    [
-     "11-24T06:51",
-     27
-    ],
-    [
-     "11-24T21:01",
-     41
-    ],
-    [
-     "11-25T04:48",
-     40
-    ],
-    [
-     "11-25T20:24",
-     19
-    ],
-    [
-     "11-26T03:25",
-     16
-    ],
-    [
-     "11-27T03:32",
-     11
-    ],
-    [
-     "11-27T19:50",
-     10
-    ],
-    [
-     "11-28T02:31",
-     10
-    ],
-    [
-     "12-03T13:10",
-     13
-    ],
-    [
-     "12-04T08:28",
-     1
-    ],
-    [
-     "12-04T19:38",
-     9
-    ],
-    [
-     "12-05T02:20",
-     16
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
      "text": "Showing up on 8 separate boards at once - either real news or a coordinated push",
      "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "SMCI",
-   "name": "Super Micro Computer Inc.",
-   "exchange": "NASDAQ",
-   "sector": "Technology",
-   "price": 25.94,
-   "pct_change": 1.41,
-   "volume": 36277374,
-   "dollar_volume": 941035081,
-   "market_cap": 17100357900,
-   "mentions": 24,
-   "mentions_24h_ago": 10,
-   "in_apewisdom": true,
-   "upvotes": 105,
-   "accel": 1.9,
-   "rank": 26,
-   "rank_jump": 26,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 24,
-    "Shortsqueeze": 1,
-    "options": 1
-   },
-   "source_count": 3,
-   "posts": [],
-   "first_seen": "2026-08-12T01:07:52+00:00",
-   "first_price": 31.6,
-   "pct_since_first_seen": -17.9,
-   "shares_per_100": 3.86,
-   "rel_volume": 0.8,
-   "high_30d": 35.81,
-   "hype_score": 27,
-   "stage": "FADING",
-   "stage_note": "Mentions are 91% off their peak of 257. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -90.7,
-   "peak_mentions": 257,
-   "series": [
-    [
-     "11-05T00:13",
-     19
-    ],
-    [
-     "11-08T23:29",
-     14
-    ],
-    [
-     "11-09T21:20",
-     42
-    ],
-    [
-     "11-10T03:59",
-     33
-    ],
-    [
-     "11-10T18:30",
-     19
-    ],
-    [
-     "11-10T23:56",
-     17
-    ],
-    [
-     "11-11T18:29",
-     15
-    ],
-    [
-     "11-12T01:23",
-     11
-    ],
-    [
-     "11-12T18:44",
-     52
-    ],
-    [
-     "11-12T23:59",
-     66
-    ],
-    [
-     "11-13T18:26",
-     34
-    ],
-    [
-     "11-14T00:15",
-     15
-    ],
-    [
-     "11-14T17:47",
-     14
-    ],
-    [
-     "11-14T23:44",
-     14
-    ],
-    [
-     "11-15T18:38",
-     11
-    ],
-    [
-     "11-15T23:51",
-     11
-    ],
-    [
-     "11-18T19:16",
-     13
-    ],
-    [
-     "11-19T01:47",
-     10
-    ],
-    [
-     "11-21T00:45",
-     17
-    ],
-    [
-     "11-21T18:53",
-     14
-    ],
-    [
-     "11-22T19:14",
-     15
-    ],
-    [
-     "11-23T00:38",
-     13
-    ],
-    [
-     "12-04T08:28",
-     10
-    ],
-    [
-     "12-05T02:20",
-     24
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    }
-   ]
-  },
-  {
-   "symbol": "MSFT",
-   "name": "Microsoft Corporation",
-   "exchange": "NASDAQ",
-   "sector": "Technology",
-   "price": 467.07,
-   "pct_change": -1.99,
-   "volume": 20402327,
-   "dollar_volume": 9529314871,
-   "market_cap": 3468552689403,
-   "mentions": 75,
-   "mentions_24h_ago": 27,
-   "in_apewisdom": true,
-   "upvotes": 179,
-   "accel": 2.5,
-   "rank": 8,
-   "rank_jump": 13,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 62,
-    "stocks": 8,
-    "StockMarket": 2
-   },
-   "source_count": 3,
-   "posts": [],
-   "first_seen": "2026-08-12T01:07:52+00:00",
-   "first_price": 503.81,
-   "pct_since_first_seen": -7.3,
-   "shares_per_100": 0.21,
-   "rel_volume": 0.7,
-   "high_30d": 555.8,
-   "hype_score": 27,
-   "stage": "FADING",
-   "stage_note": "Mentions are 80% off their peak of 370. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -79.7,
-   "peak_mentions": 370,
-   "series": [
-    [
-     "11-17T19:40",
-     48
-    ],
-    [
-     "11-18T02:14",
-     32
-    ],
-    [
-     "11-18T19:16",
-     28
-    ],
-    [
-     "11-19T01:47",
-     40
-    ],
-    [
-     "11-19T19:25",
-     38
-    ],
-    [
-     "11-20T01:42",
-     50
-    ],
-    [
-     "11-20T19:00",
-     63
-    ],
-    [
-     "11-21T00:45",
-     49
-    ],
-    [
-     "11-21T18:53",
-     30
-    ],
-    [
-     "11-22T00:10",
-     25
-    ],
-    [
-     "11-22T19:14",
-     14
-    ],
-    [
-     "11-23T00:38",
-     14
-    ],
-    [
-     "11-24T21:01",
-     26
-    ],
-    [
-     "11-25T04:48",
-     27
-    ],
-    [
-     "11-25T20:24",
-     26
-    ],
-    [
-     "11-26T03:25",
-     20
-    ],
-    [
-     "11-27T19:50",
-     23
-    ],
-    [
-     "11-28T02:31",
-     23
-    ],
-    [
-     "11-30T23:57",
-     19
-    ],
-    [
-     "12-02T08:34",
-     58
-    ],
-    [
-     "12-03T13:10",
-     28
-    ],
-    [
-     "12-04T08:28",
-     38
-    ],
-    [
-     "12-04T19:38",
-     68
-    ],
-    [
-     "12-05T02:20",
-     75
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "$100 buys 0.21 shares - needs a broker that does fractionals",
-     "level": "med"
-    },
-    {
-     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "AGI",
-   "name": "Alamos Gold Inc. Class A Common Shares",
-   "exchange": "NYSE",
-   "sector": "Basic Materials",
-   "price": 29.21,
-   "pct_change": 3.77,
-   "volume": 5819404,
-   "dollar_volume": 169984790,
-   "market_cap": 12226172944,
-   "mentions": 11,
-   "mentions_24h_ago": 9,
-   "in_apewisdom": true,
-   "upvotes": 19,
-   "accel": 1.1,
-   "rank": 51,
-   "rank_jump": 20,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 8,
-    "stocks": 2,
-    "pennystocks": 1,
-    "options": 1,
-    "wallstreetbetsELITE": 1,
-    "StockMarket": 1
-   },
-   "source_count": 6,
-   "posts": [],
-   "first_seen": "2026-08-12T01:07:52+00:00",
-   "first_price": 33.45,
-   "pct_since_first_seen": -12.7,
-   "shares_per_100": 3.42,
-   "rel_volume": 1.3,
-   "high_30d": 32.59,
-   "hype_score": 27,
-   "stage": "FADING",
-   "stage_note": "Mentions are 97% off their peak of 355. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -96.9,
-   "peak_mentions": 355,
-   "series": [
-    [
-     "11-12T18:44",
-     39
-    ],
-    [
-     "11-12T23:59",
-     30
-    ],
-    [
-     "11-14T00:15",
-     18
-    ],
-    [
-     "11-14T17:47",
-     32
-    ],
-    [
-     "11-14T23:44",
-     25
-    ],
-    [
-     "11-16T20:52",
-     19
-    ],
-    [
-     "11-17T03:32",
-     22
-    ],
-    [
-     "11-17T19:40",
-     23
-    ],
-    [
-     "11-18T02:14",
-     17
-    ],
-    [
-     "11-19T19:25",
-     24
-    ],
-    [
-     "11-20T01:42",
-     30
-    ],
-    [
-     "11-20T19:00",
-     19
-    ],
-    [
-     "11-21T18:53",
-     27
-    ],
-    [
-     "11-22T00:10",
-     20
-    ],
-    [
-     "11-22T19:14",
-     18
-    ],
-    [
-     "11-23T00:38",
-     16
-    ],
-    [
-     "11-23T22:29",
-     24
-    ],
-    [
-     "11-24T06:51",
-     21
-    ],
-    [
-     "11-28T19:43",
-     10
-    ],
-    [
-     "11-29T01:04",
-     17
-    ],
-    [
-     "11-29T20:09",
-     12
-    ],
-    [
-     "12-03T13:10",
-     13
-    ],
-    [
-     "12-04T19:38",
-     11
-    ],
-    [
-     "12-05T02:20",
-     11
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "Showing up on 6 separate boards at once - either real news or a coordinated push",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "SNDK",
-   "name": "Sandisk Corporation",
-   "exchange": "NASDAQ",
-   "sector": "Technology",
-   "price": 101.17,
-   "pct_change": 12.32,
-   "volume": 152484686,
-   "dollar_volume": 15426875682,
-   "market_cap": 129558865112,
-   "mentions": 108,
-   "mentions_24h_ago": 97,
-   "in_apewisdom": true,
-   "upvotes": 312,
-   "accel": 1.1,
-   "rank": 5,
-   "rank_jump": 1,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 103,
-    "stocks": 4,
-    "pennystocks": 1,
-    "Shortsqueeze": 1,
-    "options": 1,
-    "wallstreetbetsELITE": 1,
-    "StockMarket": 1,
-    "investing": 1,
-    "4chan": 2
-   },
-   "source_count": 9,
-   "posts": [],
-   "first_seen": "2026-11-06T17:51:38+00:00",
-   "first_price": 804.79,
-   "pct_since_first_seen": -87.4,
-   "shares_per_100": 0.99,
-   "rel_volume": 1.4,
-   "high_30d": 175.5963,
-   "hype_score": 27,
-   "stage": "FADING",
-   "stage_note": "Mentions are 48% off their peak of 206. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -47.6,
-   "peak_mentions": 206,
-   "series": [
-    [
-     "11-21T00:45",
-     206
-    ],
-    [
-     "11-21T18:53",
-     79
-    ],
-    [
-     "11-22T00:10",
-     49
-    ],
-    [
-     "11-22T19:14",
-     33
-    ],
-    [
-     "11-23T00:38",
-     30
-    ],
-    [
-     "11-23T22:29",
-     39
-    ],
-    [
-     "11-24T06:51",
-     34
-    ],
-    [
-     "11-24T21:01",
-     61
-    ],
-    [
-     "11-25T04:48",
-     77
-    ],
-    [
-     "11-25T20:24",
-     116
-    ],
-    [
-     "11-26T03:25",
-     117
-    ],
-    [
-     "11-26T20:01",
-     41
-    ],
-    [
-     "11-27T03:32",
-     26
-    ],
-    [
-     "11-27T19:50",
-     48
-    ],
-    [
-     "11-28T02:31",
-     50
-    ],
-    [
-     "11-28T19:43",
-     12
-    ],
-    [
-     "11-29T01:04",
-     15
-    ],
-    [
-     "11-29T20:09",
-     11
-    ],
-    [
-     "11-30T23:57",
-     58
-    ],
-    [
-     "12-02T08:34",
-     61
-    ],
-    [
-     "12-03T13:10",
-     38
-    ],
-    [
-     "12-04T08:28",
-     108
-    ],
-    [
-     "12-04T19:38",
-     155
-    ],
-    [
-     "12-05T02:20",
-     108
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "$100 buys 0.99 shares - needs a broker that does fractionals",
-     "level": "med"
-    },
-    {
-     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
-     "level": "med"
-    },
-    {
-     "text": "Showing up on 9 separate boards at once - either real news or a coordinated push",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "AVGO",
-   "name": "Broadcom Inc.",
-   "exchange": "NASDAQ",
-   "sector": "Technology",
-   "price": 344.07,
-   "pct_change": 1.09,
-   "volume": 16564718,
-   "dollar_volume": 5699422522,
-   "market_cap": 1642462827651,
-   "mentions": 35,
-   "mentions_24h_ago": 11,
-   "in_apewisdom": true,
-   "upvotes": 65,
-   "accel": 2.5,
-   "rank": 18,
-   "rank_jump": 21,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 33,
-    "options": 1,
-    "wallstreetbetsELITE": 1
-   },
-   "source_count": 3,
-   "posts": [],
-   "first_seen": "2026-08-13T21:30:19+00:00",
-   "first_price": 417.82,
-   "pct_since_first_seen": -17.7,
-   "shares_per_100": 0.29,
-   "rel_volume": 0.6,
-   "high_30d": 364.36,
-   "hype_score": 26,
-   "stage": "FADING",
-   "stage_note": "Mentions are 65% off their peak of 101. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -65.3,
-   "peak_mentions": 101,
-   "series": [
-    [
-     "11-13T18:26",
-     19
-    ],
-    [
-     "11-14T00:15",
-     17
-    ],
-    [
-     "11-16T20:52",
-     17
-    ],
-    [
-     "11-17T03:32",
-     21
-    ],
-    [
-     "11-17T19:40",
-     14
-    ],
-    [
-     "11-18T02:14",
-     14
-    ],
-    [
-     "11-18T19:16",
-     24
-    ],
-    [
-     "11-19T01:47",
-     23
-    ],
-    [
-     "11-19T19:25",
-     12
-    ],
-    [
-     "11-20T01:42",
-     12
-    ],
-    [
-     "11-20T19:00",
-     37
-    ],
-    [
-     "11-21T00:45",
-     29
-    ],
-    [
-     "11-21T18:53",
-     16
-    ],
-    [
-     "11-22T00:10",
-     17
-    ],
-    [
-     "11-22T19:14",
-     11
-    ],
-    [
-     "11-23T00:38",
-     10
-    ],
-    [
-     "11-23T22:29",
-     25
-    ],
-    [
-     "11-24T06:51",
-     24
-    ],
-    [
-     "11-24T21:01",
-     12
-    ],
-    [
-     "11-25T04:48",
-     12
-    ],
-    [
-     "12-02T08:34",
-     13
-    ],
-    [
-     "12-04T08:28",
-     11
-    ],
-    [
-     "12-04T19:38",
-     24
-    ],
-    [
-     "12-05T02:20",
-     35
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "$100 buys 0.29 shares - needs a broker that does fractionals",
-     "level": "med"
-    },
-    {
-     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "GOOG",
-   "name": "Alphabet Inc. Class C Capital Stock",
-   "exchange": "NASDAQ",
-   "sector": "Technology",
-   "price": 287.86,
-   "pct_change": -0.22,
-   "volume": 14607766,
-   "dollar_volume": 4204991520,
-   "market_cap": 3538950840000,
-   "mentions": 49,
-   "mentions_24h_ago": 27,
-   "in_apewisdom": true,
-   "upvotes": 244,
-   "accel": 1.7,
-   "rank": 13,
-   "rank_jump": 12,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 43,
-    "stocks": 3,
-    "Shortsqueeze": 1,
-    "options": 1
-   },
-   "source_count": 4,
-   "posts": [],
-   "first_seen": "2026-08-12T01:07:52+00:00",
-   "first_price": 343.0,
-   "pct_since_first_seen": -16.1,
-   "shares_per_100": 0.35,
-   "rel_volume": 0.5,
-   "high_30d": 321.89,
-   "hype_score": 24,
-   "stage": "FADING",
-   "stage_note": "Mentions are 93% off their peak of 665. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -92.6,
-   "peak_mentions": 665,
-   "series": [
-    [
-     "11-20T01:42",
-     144
-    ],
-    [
-     "11-20T19:00",
-     207
-    ],
-    [
-     "11-21T00:45",
-     167
-    ],
-    [
-     "11-21T18:53",
-     62
-    ],
-    [
-     "11-22T00:10",
-     49
-    ],
-    [
-     "11-22T19:14",
-     25
-    ],
-    [
-     "11-23T00:38",
-     29
-    ],
-    [
-     "11-23T22:29",
-     35
-    ],
-    [
-     "11-24T06:51",
-     24
-    ],
-    [
-     "11-24T21:01",
-     34
-    ],
-    [
-     "11-25T04:48",
-     35
-    ],
-    [
-     "11-25T20:24",
-     56
-    ],
-    [
-     "11-26T03:25",
-     51
-    ],
-    [
-     "11-26T20:01",
-     12
-    ],
-    [
-     "11-27T03:32",
-     10
-    ],
-    [
-     "11-27T19:50",
-     31
-    ],
-    [
-     "11-28T02:31",
-     32
-    ],
-    [
-     "11-29T01:04",
-     10
-    ],
-    [
-     "11-30T23:57",
-     79
-    ],
-    [
-     "12-02T08:34",
-     48
-    ],
-    [
-     "12-03T13:10",
-     34
-    ],
-    [
-     "12-04T08:28",
-     37
-    ],
-    [
-     "12-04T19:38",
-     45
-    ],
-    [
-     "12-05T02:20",
-     49
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "$100 buys 0.35 shares - needs a broker that does fractionals",
-     "level": "med"
-    },
-    {
-     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
-     "level": "med"
-    },
-    {
-     "text": "Showing up on 4 separate boards at once - either real news or a coordinated push",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "AMD",
-   "name": "Advanced Micro Devices Inc.",
-   "exchange": "NASDAQ",
-   "sector": "Technology",
-   "price": 490.29,
-   "pct_change": 7.11,
-   "volume": 28221359,
-   "dollar_volume": 13836650104,
-   "market_cap": 812075911488,
-   "mentions": 106,
-   "mentions_24h_ago": 80,
-   "in_apewisdom": true,
-   "upvotes": 314,
-   "accel": 1.3,
-   "rank": 6,
-   "rank_jump": 2,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 103,
-    "Shortsqueeze": 1,
-    "options": 1,
-    "wallstreetbetsELITE": 1,
-    "SPACs": 1,
-    "4chan": 5
-   },
-   "source_count": 6,
-   "posts": [],
-   "first_seen": "2026-08-12T01:07:52+00:00",
-   "first_price": 474.32,
-   "pct_since_first_seen": 3.4,
-   "shares_per_100": 0.2,
-   "rel_volume": 0.7,
-   "high_30d": 585.3,
-   "hype_score": 24,
-   "stage": "FADING",
-   "stage_note": "Mentions are 86% off their peak of 750. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -85.9,
-   "peak_mentions": 750,
-   "series": [
-    [
-     "11-21T00:45",
-     300
-    ],
-    [
-     "11-21T18:53",
-     139
-    ],
-    [
-     "11-22T00:10",
-     106
-    ],
-    [
-     "11-22T19:14",
-     53
-    ],
-    [
-     "11-23T00:38",
-     48
-    ],
-    [
-     "11-23T22:29",
-     129
-    ],
-    [
-     "11-24T06:51",
-     123
-    ],
-    [
-     "11-24T21:01",
-     136
-    ],
-    [
-     "11-25T04:48",
-     152
-    ],
-    [
-     "11-25T20:24",
-     137
-    ],
-    [
-     "11-26T03:25",
-     114
-    ],
-    [
-     "11-26T20:01",
-     56
-    ],
-    [
-     "11-27T03:32",
-     42
-    ],
-    [
-     "11-27T19:50",
-     46
-    ],
-    [
-     "11-28T02:31",
-     48
-    ],
-    [
-     "11-28T19:43",
-     29
-    ],
-    [
-     "11-29T01:04",
-     29
-    ],
-    [
-     "11-29T20:09",
-     20
-    ],
-    [
-     "11-30T23:57",
-     50
-    ],
-    [
-     "12-02T08:34",
-     75
-    ],
-    [
-     "12-03T13:10",
-     55
-    ],
-    [
-     "12-04T08:28",
-     96
-    ],
-    [
-     "12-04T19:38",
-     108
-    ],
-    [
-     "12-05T02:20",
-     106
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "$100 buys 0.20 shares - needs a broker that does fractionals",
-     "level": "med"
-    },
-    {
-     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
-     "level": "med"
-    },
-    {
-     "text": "Showing up on 6 separate boards at once - either real news or a coordinated push",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "IP",
-   "name": "International Paper Company",
-   "exchange": "NYSE",
-   "sector": "Basic Materials",
-   "price": 32.17,
-   "pct_change": 2.78,
-   "volume": 7568741,
-   "dollar_volume": 243486397,
-   "market_cap": 17037313712,
-   "mentions": 10,
-   "mentions_24h_ago": 5,
-   "in_apewisdom": true,
-   "upvotes": 7,
-   "accel": 1.5,
-   "rank": 60,
-   "rank_jump": 3,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 10,
-    "Shortsqueeze": 1,
-    "options": 1,
-    "wallstreetbetsELITE": 1,
-    "SPACs": 1,
-    "4chan": 3
-   },
-   "source_count": 6,
-   "posts": [],
-   "first_seen": "2026-08-16T13:44:39+00:00",
-   "first_price": 40.74,
-   "pct_since_first_seen": -21.0,
-   "shares_per_100": 3.11,
-   "rel_volume": 1.1,
-   "high_30d": 36.64,
-   "hype_score": 24,
-   "stage": "FADING",
-   "stage_note": "Mentions are 74% off their peak of 39. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -74.4,
-   "peak_mentions": 39,
-   "series": [
-    [
-     "11-12T18:44",
-     37
-    ],
-    [
-     "11-12T23:59",
-     39
-    ],
-    [
-     "11-13T18:26",
-     22
-    ],
-    [
-     "11-14T00:15",
-     20
-    ],
-    [
-     "11-14T17:47",
-     15
-    ],
-    [
-     "11-14T23:44",
-     11
-    ],
-    [
-     "11-16T20:52",
-     15
-    ],
-    [
-     "11-17T03:32",
-     18
-    ],
-    [
-     "11-17T19:40",
-     14
-    ],
-    [
-     "11-18T02:14",
-     12
-    ],
-    [
-     "11-18T19:16",
-     13
-    ],
-    [
-     "11-19T01:47",
-     17
-    ],
-    [
-     "11-19T19:25",
-     22
-    ],
-    [
-     "11-20T01:42",
-     21
-    ],
-    [
-     "11-20T19:00",
-     17
-    ],
-    [
-     "11-21T00:45",
-     18
-    ],
-    [
-     "11-21T18:53",
-     14
-    ],
-    [
-     "11-22T19:14",
-     11
-    ],
-    [
-     "11-23T00:38",
-     16
-    ],
-    [
-     "11-23T22:29",
-     17
-    ],
-    [
-     "11-24T06:51",
-     16
-    ],
-    [
-     "11-24T21:01",
-     10
-    ],
-    [
-     "11-26T03:25",
-     10
-    ],
-    [
-     "12-05T02:20",
-     10
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "Showing up on 6 separate boards at once - either real news or a coordinated push",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "IONQ",
-   "name": "IonQ Inc.",
-   "exchange": "NYSE",
-   "sector": "Technology",
-   "price": 34.64,
-   "pct_change": 20.32,
-   "volume": 82494297,
-   "dollar_volume": 2857602448,
-   "market_cap": 16034228877,
-   "mentions": 10,
-   "mentions_24h_ago": 26,
-   "in_apewisdom": true,
-   "upvotes": 14,
-   "accel": 0.5,
-   "rank": 55,
-   "rank_jump": 0,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 10
-   },
-   "source_count": 1,
-   "posts": [],
-   "first_seen": "2026-12-04T08:28:14+00:00",
-   "first_price": 34.64,
-   "pct_since_first_seen": 0.0,
-   "shares_per_100": 2.89,
-   "rel_volume": 3.4,
-   "high_30d": 35.34,
-   "hype_score": 24,
-   "stage": "FADING",
-   "stage_note": "Mentions are 55% off their peak of 22. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -54.5,
-   "peak_mentions": 22,
-   "series": [
-    [
-     "12-04T08:28",
-     22
-    ],
-    [
-     "12-04T19:38",
-     11
-    ],
-    [
-     "12-05T02:20",
-     10
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
     }
    ]
   },
@@ -2839,18 +1281,18 @@
    "volume": 911929,
    "dollar_volume": 126539268,
    "market_cap": 28884709120,
-   "mentions": 58,
-   "mentions_24h_ago": 38,
+   "mentions": 36,
+   "mentions_24h_ago": 45,
    "in_apewisdom": true,
-   "upvotes": 660,
-   "accel": 1.5,
-   "rank": 11,
-   "rank_jump": 1,
+   "upvotes": 295,
+   "accel": 0.8,
+   "rank": 7,
+   "rank_jump": 5,
    "live_mentions": 0,
    "sources": {
-    "wallstreetbets": 57,
+    "wallstreetbets": 27,
     "Shortsqueeze": 1,
-    "options": 1,
+    "options": 2,
     "wallstreetbetsELITE": 1,
     "SPACs": 1
    },
@@ -2862,16 +1304,12 @@
    "shares_per_100": 0.72,
    "rel_volume": 0.7,
    "high_30d": 139.91,
-   "hype_score": 22,
+   "hype_score": 19,
    "stage": "FADING",
-   "stage_note": "Mentions are 46% off their peak of 108. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -46.3,
+   "stage_note": "Mentions are 67% off their peak of 108. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -66.7,
    "peak_mentions": 108,
    "series": [
-    [
-     "11-21T00:45",
-     74
-    ],
     [
      "11-21T18:53",
      56
@@ -2963,6 +1401,10 @@
     [
      "12-05T02:20",
      58
+    ],
+    [
+     "12-05T20:05",
+     36
     ]
    ],
    "flags": [
@@ -2981,141 +1423,141 @@
    ]
   },
   {
-   "symbol": "CRWV",
-   "name": "CoreWeave Inc. Class A",
+   "symbol": "AMD",
+   "name": "Advanced Micro Devices Inc.",
    "exchange": "NASDAQ",
    "sector": "Technology",
-   "price": 54.61,
-   "pct_change": 4.8,
-   "volume": 47075556,
-   "dollar_volume": 2570796113,
-   "market_cap": 30370025788,
-   "mentions": 11,
-   "mentions_24h_ago": 9,
+   "price": 490.29,
+   "pct_change": 7.11,
+   "volume": 28221359,
+   "dollar_volume": 13836650104,
+   "market_cap": 812075911488,
+   "mentions": 48,
+   "mentions_24h_ago": 110,
    "in_apewisdom": true,
-   "upvotes": 15,
-   "accel": 1.1,
-   "rank": 45,
-   "rank_jump": 16,
+   "upvotes": 122,
+   "accel": 0.5,
+   "rank": 6,
+   "rank_jump": 0,
    "live_mentions": 0,
    "sources": {
-    "wallstreetbets": 10,
-    "stocks": 1,
-    "pennystocks": 1,
+    "wallstreetbets": 41,
+    "stocks": 5,
+    "Shortsqueeze": 1,
     "options": 1,
-    "StockMarket": 1,
-    "investing": 1,
-    "4chan": 1
+    "wallstreetbetsELITE": 1,
+    "SPACs": 1,
+    "4chan": 2
    },
    "source_count": 7,
    "posts": [],
-   "first_seen": "2026-10-14T20:04:02+00:00",
-   "first_price": 77.81,
-   "pct_since_first_seen": -29.8,
-   "shares_per_100": 1.83,
+   "first_seen": "2026-08-12T01:07:52+00:00",
+   "first_price": 474.32,
+   "pct_since_first_seen": 3.4,
+   "shares_per_100": 0.2,
    "rel_volume": 0.7,
-   "high_30d": 63.93,
-   "hype_score": 22,
+   "high_30d": 585.3,
+   "hype_score": 18,
    "stage": "FADING",
-   "stage_note": "Mentions are 98% off their peak of 479. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -97.7,
-   "peak_mentions": 479,
+   "stage_note": "Mentions are 94% off their peak of 750. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -93.6,
+   "peak_mentions": 750,
    "series": [
     [
-     "11-15T23:51",
-     13
-    ],
-    [
-     "11-16T20:52",
-     23
-    ],
-    [
-     "11-17T03:32",
-     25
-    ],
-    [
-     "11-17T19:40",
-     20
-    ],
-    [
-     "11-18T02:14",
-     37
-    ],
-    [
-     "11-18T19:16",
-     41
-    ],
-    [
-     "11-19T01:47",
-     24
-    ],
-    [
-     "11-19T19:25",
-     22
-    ],
-    [
-     "11-20T19:00",
-     48
-    ],
-    [
-     "11-21T00:45",
-     51
-    ],
-    [
      "11-21T18:53",
-     26
+     139
     ],
     [
      "11-22T00:10",
-     12
+     106
     ],
     [
      "11-22T19:14",
-     20
+     53
     ],
     [
      "11-23T00:38",
-     20
+     48
+    ],
+    [
+     "11-23T22:29",
+     129
     ],
     [
      "11-24T06:51",
-     22
+     123
+    ],
+    [
+     "11-24T21:01",
+     136
+    ],
+    [
+     "11-25T04:48",
+     152
     ],
     [
      "11-25T20:24",
-     37
+     137
     ],
     [
      "11-26T03:25",
-     41
+     114
     ],
     [
      "11-26T20:01",
-     19
+     56
     ],
     [
      "11-27T03:32",
-     12
+     42
+    ],
+    [
+     "11-27T19:50",
+     46
+    ],
+    [
+     "11-28T02:31",
+     48
+    ],
+    [
+     "11-28T19:43",
+     29
+    ],
+    [
+     "11-29T01:04",
+     29
+    ],
+    [
+     "11-29T20:09",
+     20
     ],
     [
      "11-30T23:57",
-     22
+     50
     ],
     [
      "12-02T08:34",
-     22
+     75
+    ],
+    [
+     "12-03T13:10",
+     55
     ],
     [
      "12-04T08:28",
-     10
+     96
     ],
     [
      "12-04T19:38",
-     11
+     108
     ],
     [
      "12-05T02:20",
-     11
+     106
+    ],
+    [
+     "12-05T20:05",
+     48
     ]
    ],
    "flags": [
@@ -3124,7 +1566,328 @@
      "level": "high"
     },
     {
+     "text": "$100 buys 0.20 shares - needs a broker that does fractionals",
+     "level": "med"
+    },
+    {
+     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
+     "level": "med"
+    },
+    {
      "text": "Showing up on 7 separate boards at once - either real news or a coordinated push",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "SNDK",
+   "name": "Sandisk Corporation",
+   "exchange": "NASDAQ",
+   "sector": "Technology",
+   "price": 101.17,
+   "pct_change": 12.32,
+   "volume": 152484686,
+   "dollar_volume": 15426875682,
+   "market_cap": 129558865112,
+   "mentions": 13,
+   "mentions_24h_ago": 158,
+   "in_apewisdom": true,
+   "upvotes": 22,
+   "accel": 0.1,
+   "rank": 27,
+   "rank_jump": 0,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 12,
+    "stocks": 1,
+    "pennystocks": 1,
+    "Shortsqueeze": 1,
+    "options": 1,
+    "wallstreetbetsELITE": 1,
+    "StockMarket": 1,
+    "investing": 1,
+    "4chan": 1
+   },
+   "source_count": 9,
+   "posts": [],
+   "first_seen": "2026-11-06T17:51:38+00:00",
+   "first_price": 804.79,
+   "pct_since_first_seen": -87.4,
+   "shares_per_100": 0.99,
+   "rel_volume": 1.4,
+   "high_30d": 175.5963,
+   "hype_score": 18,
+   "stage": "FADING",
+   "stage_note": "Mentions are 94% off their peak of 206. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -93.7,
+   "peak_mentions": 206,
+   "series": [
+    [
+     "11-21T18:53",
+     79
+    ],
+    [
+     "11-22T00:10",
+     49
+    ],
+    [
+     "11-22T19:14",
+     33
+    ],
+    [
+     "11-23T00:38",
+     30
+    ],
+    [
+     "11-23T22:29",
+     39
+    ],
+    [
+     "11-24T06:51",
+     34
+    ],
+    [
+     "11-24T21:01",
+     61
+    ],
+    [
+     "11-25T04:48",
+     77
+    ],
+    [
+     "11-25T20:24",
+     116
+    ],
+    [
+     "11-26T03:25",
+     117
+    ],
+    [
+     "11-26T20:01",
+     41
+    ],
+    [
+     "11-27T03:32",
+     26
+    ],
+    [
+     "11-27T19:50",
+     48
+    ],
+    [
+     "11-28T02:31",
+     50
+    ],
+    [
+     "11-28T19:43",
+     12
+    ],
+    [
+     "11-29T01:04",
+     15
+    ],
+    [
+     "11-29T20:09",
+     11
+    ],
+    [
+     "11-30T23:57",
+     58
+    ],
+    [
+     "12-02T08:34",
+     61
+    ],
+    [
+     "12-03T13:10",
+     38
+    ],
+    [
+     "12-04T08:28",
+     108
+    ],
+    [
+     "12-04T19:38",
+     155
+    ],
+    [
+     "12-05T02:20",
+     108
+    ],
+    [
+     "12-05T20:05",
+     13
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
+     "level": "high"
+    },
+    {
+     "text": "$100 buys 0.99 shares - needs a broker that does fractionals",
+     "level": "med"
+    },
+    {
+     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
+     "level": "med"
+    },
+    {
+     "text": "Showing up on 9 separate boards at once - either real news or a coordinated push",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "TSLA",
+   "name": "Tesla Inc.",
+   "exchange": "NASDAQ",
+   "sector": "Industrials",
+   "price": 424.655,
+   "pct_change": 0.01,
+   "volume": 25044440,
+   "dollar_volume": 10635246668,
+   "market_cap": 1678558425559,
+   "mentions": 32,
+   "mentions_24h_ago": 54,
+   "in_apewisdom": true,
+   "upvotes": 310,
+   "accel": 0.6,
+   "rank": 8,
+   "rank_jump": 0,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 31,
+    "Shortsqueeze": 1,
+    "wallstreetbetsELITE": 1,
+    "SPACs": 1
+   },
+   "source_count": 4,
+   "posts": [],
+   "first_seen": "2026-08-12T01:07:52+00:00",
+   "first_price": 332.81,
+   "pct_since_first_seen": 27.6,
+   "shares_per_100": 0.24,
+   "rel_volume": 0.7,
+   "high_30d": 424.76,
+   "hype_score": 17,
+   "stage": "FADING",
+   "stage_note": "Mentions are 90% off their peak of 306. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -89.5,
+   "peak_mentions": 306,
+   "series": [
+    [
+     "11-19T19:25",
+     24
+    ],
+    [
+     "11-20T01:42",
+     24
+    ],
+    [
+     "11-20T19:00",
+     35
+    ],
+    [
+     "11-21T00:45",
+     47
+    ],
+    [
+     "11-21T18:53",
+     34
+    ],
+    [
+     "11-22T00:10",
+     21
+    ],
+    [
+     "11-22T19:14",
+     20
+    ],
+    [
+     "11-23T00:38",
+     18
+    ],
+    [
+     "11-23T22:29",
+     35
+    ],
+    [
+     "11-24T06:51",
+     34
+    ],
+    [
+     "11-24T21:01",
+     34
+    ],
+    [
+     "11-25T04:48",
+     31
+    ],
+    [
+     "11-25T20:24",
+     31
+    ],
+    [
+     "11-26T03:25",
+     28
+    ],
+    [
+     "11-26T20:01",
+     12
+    ],
+    [
+     "11-27T19:50",
+     47
+    ],
+    [
+     "11-28T02:31",
+     50
+    ],
+    [
+     "11-30T23:57",
+     113
+    ],
+    [
+     "12-02T08:34",
+     52
+    ],
+    [
+     "12-03T13:10",
+     45
+    ],
+    [
+     "12-04T08:28",
+     60
+    ],
+    [
+     "12-04T19:38",
+     54
+    ],
+    [
+     "12-05T02:20",
+     44
+    ],
+    [
+     "12-05T20:05",
+     32
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
+     "level": "high"
+    },
+    {
+     "text": "$100 buys 0.24 shares - needs a broker that does fractionals",
+     "level": "med"
+    },
+    {
+     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
+     "level": "med"
+    },
+    {
+     "text": "Showing up on 4 separate boards at once - either real news or a coordinated push",
      "level": "med"
     }
    ]
@@ -3139,23 +1902,23 @@
    "volume": 68760778,
    "dollar_volume": 9536432300,
    "market_cap": 1883557725801,
-   "mentions": 39,
-   "mentions_24h_ago": 26,
+   "mentions": 22,
+   "mentions_24h_ago": 37,
    "in_apewisdom": true,
-   "upvotes": 123,
-   "accel": 1.4,
-   "rank": 16,
-   "rank_jump": 6,
+   "upvotes": 222,
+   "accel": 0.6,
+   "rank": 14,
+   "rank_jump": 0,
    "live_mentions": 0,
    "sources": {
-    "wallstreetbets": 32,
-    "stocks": 2,
+    "wallstreetbets": 20,
     "pennystocks": 1,
     "Shortsqueeze": 1,
     "options": 1,
     "wallstreetbetsELITE": 1,
     "SPACs": 1,
-    "StockMarket": 2
+    "StockMarket": 1,
+    "investing": 1
    },
    "source_count": 8,
    "posts": [],
@@ -3165,16 +1928,12 @@
    "shares_per_100": 0.72,
    "rel_volume": 0.7,
    "high_30d": 148.58,
-   "hype_score": 22,
+   "hype_score": 17,
    "stage": "FADING",
-   "stage_note": "Mentions are 92% off their peak of 503. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -92.2,
+   "stage_note": "Mentions are 96% off their peak of 503. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -95.6,
    "peak_mentions": 503,
    "series": [
-    [
-     "11-20T19:00",
-     97
-    ],
     [
      "11-21T00:45",
      84
@@ -3266,6 +2025,10 @@
     [
      "12-05T02:20",
      39
+    ],
+    [
+     "12-05T20:05",
+     22
     ]
    ],
    "flags": [
@@ -3297,21 +2060,21 @@
    "volume": 34951618,
    "dollar_volume": 26591190974,
    "market_cap": 861795407246,
-   "mentions": 81,
-   "mentions_24h_ago": 99,
+   "mentions": 26,
+   "mentions_24h_ago": 87,
    "in_apewisdom": true,
-   "upvotes": 204,
-   "accel": 0.8,
-   "rank": 7,
+   "upvotes": 68,
+   "accel": 0.3,
+   "rank": 11,
    "rank_jump": 0,
    "live_mentions": 0,
    "sources": {
-    "wallstreetbets": 77,
-    "stocks": 2,
+    "wallstreetbets": 23,
     "Shortsqueeze": 1,
     "options": 1,
     "wallstreetbetsELITE": 1,
-    "SPACs": 1
+    "SPACs": 1,
+    "StockMarket": 2
    },
    "source_count": 6,
    "posts": [],
@@ -3321,16 +2084,12 @@
    "shares_per_100": 0.13,
    "rel_volume": 1.0,
    "high_30d": 983.23,
-   "hype_score": 22,
+   "hype_score": 17,
    "stage": "FADING",
-   "stage_note": "Mentions are 88% off their peak of 661. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -87.7,
+   "stage_note": "Mentions are 96% off their peak of 661. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -96.1,
    "peak_mentions": 661,
    "series": [
-    [
-     "11-21T00:45",
-     253
-    ],
     [
      "11-21T18:53",
      121
@@ -3422,6 +2181,10 @@
     [
      "12-05T02:20",
      81
+    ],
+    [
+     "12-05T20:05",
+     26
     ]
    ],
    "flags": [
@@ -3444,512 +2207,137 @@
    ]
   },
   {
-   "symbol": "HOOD",
-   "name": "Robinhood Markets Inc. Class A",
-   "exchange": "NASDAQ",
-   "sector": "Finance",
-   "price": 73.23,
-   "pct_change": -2.9,
-   "volume": 31652521,
-   "dollar_volume": 2317914112,
-   "market_cap": 65942976215,
-   "mentions": 13,
-   "mentions_24h_ago": 20,
-   "in_apewisdom": true,
-   "upvotes": 17,
-   "accel": 0.7,
-   "rank": 43,
-   "rank_jump": 0,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 13,
-    "stocks": 1,
-    "options": 1,
-    "investing": 1
-   },
-   "source_count": 4,
-   "posts": [],
-   "first_seen": "2026-08-12T01:07:52+00:00",
-   "first_price": 94.38,
-   "pct_since_first_seen": -22.4,
-   "shares_per_100": 1.37,
-   "rel_volume": 1.5,
-   "high_30d": 96.58,
-   "hype_score": 21,
-   "stage": "FADING",
-   "stage_note": "Mentions are 92% off their peak of 170. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -92.4,
-   "peak_mentions": 170,
-   "series": [
-    [
-     "10-20T19:55",
-     18
-    ],
-    [
-     "10-20T23:03",
-     19
-    ],
-    [
-     "10-26T17:11",
-     11
-    ],
-    [
-     "10-26T22:28",
-     15
-    ],
-    [
-     "10-27T01:54",
-     14
-    ],
-    [
-     "10-27T16:17",
-     19
-    ],
-    [
-     "10-27T21:08",
-     96
-    ],
-    [
-     "10-28T01:03",
-     130
-    ],
-    [
-     "10-28T17:02",
-     170
-    ],
-    [
-     "10-28T22:23",
-     74
-    ],
-    [
-     "10-29T02:14",
-     59
-    ],
-    [
-     "11-16T20:52",
-     16
-    ],
-    [
-     "11-17T03:32",
-     27
-    ],
-    [
-     "11-17T19:40",
-     19
-    ],
-    [
-     "11-19T01:47",
-     10
-    ],
-    [
-     "11-20T01:42",
-     10
-    ],
-    [
-     "11-20T19:00",
-     16
-    ],
-    [
-     "11-21T00:45",
-     19
-    ],
-    [
-     "11-24T21:01",
-     11
-    ],
-    [
-     "11-25T04:48",
-     10
-    ],
-    [
-     "11-30T23:57",
-     15
-    ],
-    [
-     "12-03T13:10",
-     13
-    ],
-    [
-     "12-04T08:28",
-     18
-    ],
-    [
-     "12-05T02:20",
-     13
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
-     "level": "med"
-    },
-    {
-     "text": "Showing up on 4 separate boards at once - either real news or a coordinated push",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "IBM",
-   "name": "International Business Machines Corporation",
-   "exchange": "NYSE",
-   "sector": "Technology",
-   "price": 274.84,
-   "pct_change": 8.78,
-   "volume": 13613096,
-   "dollar_volume": 3741423304,
-   "market_cap": 259757002046,
-   "mentions": 10,
-   "mentions_24h_ago": 20,
-   "in_apewisdom": true,
-   "upvotes": 25,
-   "accel": 0.6,
-   "rank": 61,
-   "rank_jump": 0,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 7,
-    "wallstreetbetsELITE": 1
-   },
-   "source_count": 2,
-   "posts": [],
-   "first_seen": "2026-12-04T08:28:14+00:00",
-   "first_price": 274.84,
-   "pct_since_first_seen": 0.0,
-   "shares_per_100": 0.36,
-   "rel_volume": 2.7,
-   "high_30d": 274.67,
-   "hype_score": 21,
-   "stage": "FADING",
-   "stage_note": "Mentions are 50% off their peak of 20. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -50.0,
-   "peak_mentions": 20,
-   "series": [
-    [
-     "12-04T08:28",
-     20
-    ],
-    [
-     "12-04T19:38",
-     10
-    ],
-    [
-     "12-05T02:20",
-     10
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "$100 buys 0.36 shares - needs a broker that does fractionals",
-     "level": "med"
-    },
-    {
-     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "AMZN",
-   "name": "Amazon.com Inc.",
-   "exchange": "NASDAQ",
-   "sector": "Consumer Discretionary",
-   "price": 258.74,
-   "pct_change": -1.42,
-   "volume": 34739092,
-   "dollar_volume": 8988392664,
-   "market_cap": 2797791405294,
-   "mentions": 21,
-   "mentions_24h_ago": 17,
-   "in_apewisdom": true,
-   "upvotes": 137,
-   "accel": 1.2,
-   "rank": 30,
-   "rank_jump": 5,
-   "live_mentions": 0,
-   "sources": {
-    "wallstreetbets": 13,
-    "stocks": 3,
-    "options": 1,
-    "StockMarket": 2
-   },
-   "source_count": 4,
-   "posts": [],
-   "first_seen": "2026-08-12T01:07:52+00:00",
-   "first_price": 272.27,
-   "pct_since_first_seen": -5.0,
-   "shares_per_100": 0.39,
-   "rel_volume": 0.7,
-   "high_30d": 270.87,
-   "hype_score": 20,
-   "stage": "FADING",
-   "stage_note": "Mentions are 89% off their peak of 187. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -88.8,
-   "peak_mentions": 187,
-   "series": [
-    [
-     "11-17T03:32",
-     27
-    ],
-    [
-     "11-18T19:16",
-     50
-    ],
-    [
-     "11-19T01:47",
-     75
-    ],
-    [
-     "11-19T19:25",
-     75
-    ],
-    [
-     "11-20T01:42",
-     57
-    ],
-    [
-     "11-21T00:45",
-     48
-    ],
-    [
-     "11-21T18:53",
-     35
-    ],
-    [
-     "11-22T00:10",
-     27
-    ],
-    [
-     "11-22T19:14",
-     16
-    ],
-    [
-     "11-23T00:38",
-     13
-    ],
-    [
-     "11-23T22:29",
-     14
-    ],
-    [
-     "11-24T06:51",
-     12
-    ],
-    [
-     "11-24T21:01",
-     16
-    ],
-    [
-     "11-25T04:48",
-     20
-    ],
-    [
-     "11-25T20:24",
-     31
-    ],
-    [
-     "11-26T03:25",
-     27
-    ],
-    [
-     "11-26T20:01",
-     10
-    ],
-    [
-     "11-28T02:31",
-     12
-    ],
-    [
-     "11-30T23:57",
-     21
-    ],
-    [
-     "12-02T08:34",
-     50
-    ],
-    [
-     "12-03T13:10",
-     25
-    ],
-    [
-     "12-04T08:28",
-     25
-    ],
-    [
-     "12-04T19:38",
-     17
-    ],
-    [
-     "12-05T02:20",
-     21
-    ]
-   ],
-   "flags": [
-    {
-     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
-     "level": "high"
-    },
-    {
-     "text": "$100 buys 0.39 shares - needs a broker that does fractionals",
-     "level": "med"
-    },
-    {
-     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
-     "level": "med"
-    },
-    {
-     "text": "Showing up on 4 separate boards at once - either real news or a coordinated push",
-     "level": "med"
-    }
-   ]
-  },
-  {
-   "symbol": "META",
-   "name": "Meta Platforms Inc. Class A",
+   "symbol": "AVGO",
+   "name": "Broadcom Inc.",
    "exchange": "NASDAQ",
    "sector": "Technology",
-   "price": 627.51,
-   "pct_change": -2.91,
-   "volume": 10509152,
-   "dollar_volume": 6594597971,
-   "market_cap": 1604066948670,
-   "mentions": 24,
-   "mentions_24h_ago": 21,
+   "price": 344.07,
+   "pct_change": 1.09,
+   "volume": 16564718,
+   "dollar_volume": 5699422522,
+   "market_cap": 1642462827651,
+   "mentions": 17,
+   "mentions_24h_ago": 24,
    "in_apewisdom": true,
-   "upvotes": 88,
-   "accel": 1.1,
-   "rank": 25,
+   "upvotes": 32,
+   "accel": 0.8,
+   "rank": 22,
    "rank_jump": 9,
    "live_mentions": 0,
    "sources": {
-    "wallstreetbets": 19,
-    "stocks": 4,
-    "pennystocks": 1,
-    "Shortsqueeze": 1,
+    "wallstreetbets": 17,
     "options": 1,
-    "wallstreetbetsELITE": 1,
-    "SPACs": 1,
-    "StockMarket": 1,
-    "investing": 1,
-    "4chan": 1
+    "wallstreetbetsELITE": 1
    },
-   "source_count": 10,
+   "source_count": 3,
    "posts": [],
-   "first_seen": "2026-08-12T01:07:52+00:00",
-   "first_price": 599.12,
-   "pct_since_first_seen": 4.7,
-   "shares_per_100": 0.16,
-   "rel_volume": 0.5,
-   "high_30d": 648.85,
-   "hype_score": 20,
+   "first_seen": "2026-08-13T21:30:19+00:00",
+   "first_price": 417.82,
+   "pct_since_first_seen": -17.7,
+   "shares_per_100": 0.29,
+   "rel_volume": 0.6,
+   "high_30d": 364.36,
+   "hype_score": 16,
    "stage": "FADING",
-   "stage_note": "Mentions are 94% off their peak of 431. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -94.4,
-   "peak_mentions": 431,
+   "stage_note": "Mentions are 83% off their peak of 101. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -83.2,
+   "peak_mentions": 101,
    "series": [
     [
-     "11-18T02:14",
-     16
-    ],
-    [
-     "11-18T19:16",
-     19
-    ],
-    [
-     "11-19T01:47",
+     "11-14T00:15",
      17
     ],
     [
-     "11-19T19:25",
-     19
+     "11-16T20:52",
+     17
     ],
     [
-     "11-20T01:42",
-     34
-    ],
-    [
-     "11-20T19:00",
-     48
-    ],
-    [
-     "11-21T00:45",
-     44
-    ],
-    [
-     "11-21T18:53",
-     35
-    ],
-    [
-     "11-22T00:10",
-     32
-    ],
-    [
-     "11-22T19:14",
+     "11-17T03:32",
      21
     ],
     [
-     "11-23T00:38",
-     15
+     "11-17T19:40",
+     14
     ],
     [
-     "11-23T22:29",
-     13
+     "11-18T02:14",
+     14
     ],
     [
-     "11-24T06:51",
+     "11-18T19:16",
+     24
+    ],
+    [
+     "11-19T01:47",
+     23
+    ],
+    [
+     "11-19T19:25",
+     12
+    ],
+    [
+     "11-20T01:42",
+     12
+    ],
+    [
+     "11-20T19:00",
+     37
+    ],
+    [
+     "11-21T00:45",
+     29
+    ],
+    [
+     "11-21T18:53",
+     16
+    ],
+    [
+     "11-22T00:10",
      17
     ],
     [
-     "11-24T21:01",
-     20
+     "11-22T19:14",
+     11
     ],
     [
-     "11-25T04:48",
-     20
-    ],
-    [
-     "11-25T20:24",
-     34
-    ],
-    [
-     "11-26T03:25",
-     32
-    ],
-    [
-     "11-26T20:01",
+     "11-23T00:38",
      10
     ],
     [
-     "11-30T23:57",
-     11
+     "11-23T22:29",
+     25
+    ],
+    [
+     "11-24T06:51",
+     24
+    ],
+    [
+     "11-24T21:01",
+     12
+    ],
+    [
+     "11-25T04:48",
+     12
     ],
     [
      "12-02T08:34",
      13
     ],
     [
-     "12-03T13:10",
-     12
-    ],
-    [
      "12-04T08:28",
-     26
+     11
     ],
     [
      "12-04T19:38",
-     27
+     24
     ],
     [
      "12-05T02:20",
-     24
+     35
+    ],
+    [
+     "12-05T20:05",
+     17
     ]
    ],
    "flags": [
@@ -3958,15 +2346,11 @@
      "level": "high"
     },
     {
-     "text": "$100 buys 0.16 shares - needs a broker that does fractionals",
+     "text": "$100 buys 0.29 shares - needs a broker that does fractionals",
      "level": "med"
     },
     {
      "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
-     "level": "med"
-    },
-    {
-     "text": "Showing up on 10 separate boards at once - either real news or a coordinated push",
      "level": "med"
     }
    ]
@@ -3981,17 +2365,17 @@
    "volume": 27739263,
    "dollar_volume": 8089262849,
    "market_cap": 3585149233200,
-   "mentions": 47,
-   "mentions_24h_ago": 46,
+   "mentions": 13,
+   "mentions_24h_ago": 43,
    "in_apewisdom": true,
-   "upvotes": 100,
-   "accel": 1.0,
-   "rank": 14,
+   "upvotes": 35,
+   "accel": 0.4,
+   "rank": 28,
    "rank_jump": 0,
    "live_mentions": 0,
    "sources": {
-    "wallstreetbets": 40,
-    "stocks": 4,
+    "wallstreetbets": 13,
+    "stocks": 1,
     "options": 1,
     "wallstreetbetsELITE": 1,
     "StockMarket": 1,
@@ -4006,16 +2390,12 @@
    "shares_per_100": 0.34,
    "rel_volume": 0.7,
    "high_30d": 324.89,
-   "hype_score": 20,
+   "hype_score": 16,
    "stage": "FADING",
-   "stage_note": "Mentions are 85% off their peak of 315. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -85.1,
+   "stage_note": "Mentions are 96% off their peak of 315. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -95.9,
    "peak_mentions": 315,
    "series": [
-    [
-     "11-19T19:25",
-     71
-    ],
     [
      "11-20T01:42",
      96
@@ -4107,6 +2487,10 @@
     [
      "12-05T02:20",
      47
+    ],
+    [
+     "12-05T20:05",
+     13
     ]
    ],
    "flags": [
@@ -4129,105 +2513,144 @@
    ]
   },
   {
-   "symbol": "CRWD",
-   "name": "CrowdStrike Holdings Inc. Class A",
+   "symbol": "META",
+   "name": "Meta Platforms Inc. Class A",
    "exchange": "NASDAQ",
    "sector": "Technology",
-   "price": 271.58,
-   "pct_change": 13.51,
-   "volume": 23052297,
-   "dollar_volume": 6260542819,
-   "market_cap": 279889403173,
-   "mentions": 11,
-   "mentions_24h_ago": 37,
+   "price": 627.51,
+   "pct_change": -2.91,
+   "volume": 10509152,
+   "dollar_volume": 6594597971,
+   "market_cap": 1604066948670,
+   "mentions": 10,
+   "mentions_24h_ago": 27,
    "in_apewisdom": true,
-   "upvotes": 21,
-   "accel": 0.4,
-   "rank": 52,
+   "upvotes": 38,
+   "accel": 0.5,
+   "rank": 38,
    "rank_jump": 0,
    "live_mentions": 0,
    "sources": {
-    "wallstreetbets": 11,
+    "wallstreetbets": 9,
+    "stocks": 1,
+    "pennystocks": 1,
+    "Shortsqueeze": 1,
+    "options": 1,
     "wallstreetbetsELITE": 1,
-    "StockMarket": 1
+    "SPACs": 1,
+    "StockMarket": 1,
+    "investing": 1,
+    "4chan": 1
    },
-   "source_count": 3,
+   "source_count": 10,
    "posts": [],
-   "first_seen": "2026-11-05T18:35:51+00:00",
-   "first_price": 241.0,
-   "pct_since_first_seen": 12.7,
-   "shares_per_100": 0.37,
-   "rel_volume": 2.0,
-   "high_30d": 271.62,
-   "hype_score": 20,
+   "first_seen": "2026-08-12T01:07:52+00:00",
+   "first_price": 599.12,
+   "pct_since_first_seen": 4.7,
+   "shares_per_100": 0.16,
+   "rel_volume": 0.5,
+   "high_30d": 648.85,
+   "hype_score": 15,
    "stage": "FADING",
-   "stage_note": "Mentions are 72% off their peak of 40. Whatever this was, the crowd has moved on.",
-   "off_mention_peak": -72.5,
-   "peak_mentions": 40,
+   "stage_note": "Mentions are 98% off their peak of 431. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -97.7,
+   "peak_mentions": 431,
    "series": [
     [
-     "11-05T18:35",
-     11
-    ],
-    [
-     "11-05T23:58",
-     12
-    ],
-    [
-     "11-14T00:15",
-     10
-    ],
-    [
-     "11-18T02:14",
-     10
+     "11-18T19:16",
+     19
     ],
     [
      "11-19T01:47",
-     16
-    ],
-    [
-     "11-19T19:25",
-     20
-    ],
-    [
-     "11-20T01:42",
-     10
-    ],
-    [
-     "11-21T00:45",
-     32
-    ],
-    [
-     "11-21T18:53",
-     29
-    ],
-    [
-     "11-23T22:29",
-     34
-    ],
-    [
-     "11-24T06:51",
-     40
-    ],
-    [
-     "11-30T23:57",
-     18
-    ],
-    [
-     "12-03T13:10",
      17
     ],
     [
-     "12-04T08:28",
-     40
+     "11-19T19:25",
+     19
     ],
     [
-     "12-04T19:38",
+     "11-20T01:42",
+     34
+    ],
+    [
+     "11-20T19:00",
+     48
+    ],
+    [
+     "11-21T00:45",
+     44
+    ],
+    [
+     "11-21T18:53",
+     35
+    ],
+    [
+     "11-22T00:10",
+     32
+    ],
+    [
+     "11-22T19:14",
+     21
+    ],
+    [
+     "11-23T00:38",
+     15
+    ],
+    [
+     "11-23T22:29",
+     13
+    ],
+    [
+     "11-24T06:51",
+     17
+    ],
+    [
+     "11-24T21:01",
+     20
+    ],
+    [
+     "11-25T04:48",
+     20
+    ],
+    [
+     "11-25T20:24",
+     34
+    ],
+    [
+     "11-26T03:25",
+     32
+    ],
+    [
+     "11-26T20:01",
      10
     ],
     [
-     "12-05T02:20",
+     "11-30T23:57",
      11
+    ],
+    [
+     "12-02T08:34",
+     13
+    ],
+    [
+     "12-03T13:10",
+     12
+    ],
+    [
+     "12-04T08:28",
+     26
+    ],
+    [
+     "12-04T19:38",
+     27
+    ],
+    [
+     "12-05T02:20",
+     24
+    ],
+    [
+     "12-05T20:05",
+     10
     ]
    ],
    "flags": [
@@ -4236,11 +2659,978 @@
      "level": "high"
     },
     {
-     "text": "$100 buys 0.37 shares - needs a broker that does fractionals",
+     "text": "$100 buys 0.16 shares - needs a broker that does fractionals",
      "level": "med"
     },
     {
      "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
+     "level": "med"
+    },
+    {
+     "text": "Showing up on 10 separate boards at once - either real news or a coordinated push",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "GOOG",
+   "name": "Alphabet Inc. Class C Capital Stock",
+   "exchange": "NASDAQ",
+   "sector": "Technology",
+   "price": 287.86,
+   "pct_change": -0.22,
+   "volume": 14607766,
+   "dollar_volume": 4204991520,
+   "market_cap": 3538950840000,
+   "mentions": 12,
+   "mentions_24h_ago": 45,
+   "in_apewisdom": true,
+   "upvotes": 22,
+   "accel": 0.3,
+   "rank": 34,
+   "rank_jump": 0,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 11,
+    "Shortsqueeze": 1,
+    "wallstreetbetsELITE": 1
+   },
+   "source_count": 3,
+   "posts": [],
+   "first_seen": "2026-08-12T01:07:52+00:00",
+   "first_price": 343.0,
+   "pct_since_first_seen": -16.1,
+   "shares_per_100": 0.35,
+   "rel_volume": 0.5,
+   "high_30d": 321.89,
+   "hype_score": 12,
+   "stage": "FADING",
+   "stage_note": "Mentions are 98% off their peak of 665. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -98.2,
+   "peak_mentions": 665,
+   "series": [
+    [
+     "11-20T19:00",
+     207
+    ],
+    [
+     "11-21T00:45",
+     167
+    ],
+    [
+     "11-21T18:53",
+     62
+    ],
+    [
+     "11-22T00:10",
+     49
+    ],
+    [
+     "11-22T19:14",
+     25
+    ],
+    [
+     "11-23T00:38",
+     29
+    ],
+    [
+     "11-23T22:29",
+     35
+    ],
+    [
+     "11-24T06:51",
+     24
+    ],
+    [
+     "11-24T21:01",
+     34
+    ],
+    [
+     "11-25T04:48",
+     35
+    ],
+    [
+     "11-25T20:24",
+     56
+    ],
+    [
+     "11-26T03:25",
+     51
+    ],
+    [
+     "11-26T20:01",
+     12
+    ],
+    [
+     "11-27T03:32",
+     10
+    ],
+    [
+     "11-27T19:50",
+     31
+    ],
+    [
+     "11-28T02:31",
+     32
+    ],
+    [
+     "11-29T01:04",
+     10
+    ],
+    [
+     "11-30T23:57",
+     79
+    ],
+    [
+     "12-02T08:34",
+     48
+    ],
+    [
+     "12-03T13:10",
+     34
+    ],
+    [
+     "12-04T08:28",
+     37
+    ],
+    [
+     "12-04T19:38",
+     45
+    ],
+    [
+     "12-05T02:20",
+     49
+    ],
+    [
+     "12-05T20:05",
+     12
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
+     "level": "high"
+    },
+    {
+     "text": "$100 buys 0.35 shares - needs a broker that does fractionals",
+     "level": "med"
+    },
+    {
+     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon.com Inc.",
+   "exchange": "NASDAQ",
+   "sector": "Consumer Discretionary",
+   "price": 258.74,
+   "pct_change": -1.42,
+   "volume": 34739092,
+   "dollar_volume": 8988392664,
+   "market_cap": 2797791405294,
+   "mentions": 10,
+   "mentions_24h_ago": 18,
+   "in_apewisdom": true,
+   "upvotes": 137,
+   "accel": 0.7,
+   "rank": 43,
+   "rank_jump": 0,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 8
+   },
+   "source_count": 1,
+   "posts": [],
+   "first_seen": "2026-08-12T01:07:52+00:00",
+   "first_price": 272.27,
+   "pct_since_first_seen": -5.0,
+   "shares_per_100": 0.39,
+   "rel_volume": 0.7,
+   "high_30d": 270.87,
+   "hype_score": 9,
+   "stage": "FADING",
+   "stage_note": "Mentions are 95% off their peak of 187. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -94.7,
+   "peak_mentions": 187,
+   "series": [
+    [
+     "11-18T19:16",
+     50
+    ],
+    [
+     "11-19T01:47",
+     75
+    ],
+    [
+     "11-19T19:25",
+     75
+    ],
+    [
+     "11-20T01:42",
+     57
+    ],
+    [
+     "11-21T00:45",
+     48
+    ],
+    [
+     "11-21T18:53",
+     35
+    ],
+    [
+     "11-22T00:10",
+     27
+    ],
+    [
+     "11-22T19:14",
+     16
+    ],
+    [
+     "11-23T00:38",
+     13
+    ],
+    [
+     "11-23T22:29",
+     14
+    ],
+    [
+     "11-24T06:51",
+     12
+    ],
+    [
+     "11-24T21:01",
+     16
+    ],
+    [
+     "11-25T04:48",
+     20
+    ],
+    [
+     "11-25T20:24",
+     31
+    ],
+    [
+     "11-26T03:25",
+     27
+    ],
+    [
+     "11-26T20:01",
+     10
+    ],
+    [
+     "11-28T02:31",
+     12
+    ],
+    [
+     "11-30T23:57",
+     21
+    ],
+    [
+     "12-02T08:34",
+     50
+    ],
+    [
+     "12-03T13:10",
+     25
+    ],
+    [
+     "12-04T08:28",
+     25
+    ],
+    [
+     "12-04T19:38",
+     17
+    ],
+    [
+     "12-05T02:20",
+     21
+    ],
+    [
+     "12-05T20:05",
+     10
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
+     "level": "high"
+    },
+    {
+     "text": "$100 buys 0.39 shares - needs a broker that does fractionals",
+     "level": "med"
+    },
+    {
+     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "ORCL",
+   "name": "Oracle Corporation",
+   "exchange": "NYSE",
+   "sector": "Technology",
+   "price": 107.68,
+   "pct_change": 0.46,
+   "volume": 26880680,
+   "dollar_volume": 2894511622,
+   "market_cap": 325595892480,
+   "mentions": 18,
+   "mentions_24h_ago": 51,
+   "in_apewisdom": true,
+   "upvotes": 185,
+   "accel": 0.4,
+   "rank": 18,
+   "rank_jump": 2,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 15
+   },
+   "source_count": 1,
+   "posts": [],
+   "first_seen": "2026-08-13T00:09:09+00:00",
+   "first_price": 153.28,
+   "pct_since_first_seen": -29.7,
+   "shares_per_100": 0.93,
+   "rel_volume": 0.7,
+   "high_30d": 144.54,
+   "hype_score": 9,
+   "stage": "FADING",
+   "stage_note": "Mentions are 94% off their peak of 286. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -93.7,
+   "peak_mentions": 286,
+   "series": [
+    [
+     "11-02T20:40",
+     17
+    ],
+    [
+     "11-03T02:49",
+     19
+    ],
+    [
+     "11-03T18:17",
+     12
+    ],
+    [
+     "11-05T18:35",
+     15
+    ],
+    [
+     "11-06T17:51",
+     31
+    ],
+    [
+     "11-06T22:53",
+     50
+    ],
+    [
+     "11-07T02:37",
+     53
+    ],
+    [
+     "11-07T17:37",
+     49
+    ],
+    [
+     "11-11T18:29",
+     18
+    ],
+    [
+     "11-12T01:23",
+     19
+    ],
+    [
+     "11-17T03:32",
+     12
+    ],
+    [
+     "11-20T19:00",
+     31
+    ],
+    [
+     "11-21T00:45",
+     28
+    ],
+    [
+     "11-21T18:53",
+     13
+    ],
+    [
+     "11-22T00:10",
+     14
+    ],
+    [
+     "11-22T19:14",
+     13
+    ],
+    [
+     "11-23T00:38",
+     12
+    ],
+    [
+     "11-25T20:24",
+     14
+    ],
+    [
+     "11-26T03:25",
+     11
+    ],
+    [
+     "12-02T08:34",
+     14
+    ],
+    [
+     "12-04T08:28",
+     12
+    ],
+    [
+     "12-04T19:38",
+     49
+    ],
+    [
+     "12-05T02:20",
+     63
+    ],
+    [
+     "12-05T20:05",
+     18
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
+     "level": "high"
+    },
+    {
+     "text": "$100 buys 0.93 shares - needs a broker that does fractionals",
+     "level": "med"
+    },
+    {
+     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "MSFT",
+   "name": "Microsoft Corporation",
+   "exchange": "NASDAQ",
+   "sector": "Technology",
+   "price": 467.07,
+   "pct_change": -1.99,
+   "volume": 20402327,
+   "dollar_volume": 9529314871,
+   "market_cap": 3468552689403,
+   "mentions": 14,
+   "mentions_24h_ago": 68,
+   "in_apewisdom": true,
+   "upvotes": 19,
+   "accel": 0.3,
+   "rank": 26,
+   "rank_jump": 0,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 13
+   },
+   "source_count": 1,
+   "posts": [],
+   "first_seen": "2026-08-12T01:07:52+00:00",
+   "first_price": 503.81,
+   "pct_since_first_seen": -7.3,
+   "shares_per_100": 0.21,
+   "rel_volume": 0.7,
+   "high_30d": 555.8,
+   "hype_score": 8,
+   "stage": "FADING",
+   "stage_note": "Mentions are 96% off their peak of 370. Whatever this was, the crowd has moved on.",
+   "off_mention_peak": -96.2,
+   "peak_mentions": 370,
+   "series": [
+    [
+     "11-18T02:14",
+     32
+    ],
+    [
+     "11-18T19:16",
+     28
+    ],
+    [
+     "11-19T01:47",
+     40
+    ],
+    [
+     "11-19T19:25",
+     38
+    ],
+    [
+     "11-20T01:42",
+     50
+    ],
+    [
+     "11-20T19:00",
+     63
+    ],
+    [
+     "11-21T00:45",
+     49
+    ],
+    [
+     "11-21T18:53",
+     30
+    ],
+    [
+     "11-22T00:10",
+     25
+    ],
+    [
+     "11-22T19:14",
+     14
+    ],
+    [
+     "11-23T00:38",
+     14
+    ],
+    [
+     "11-24T21:01",
+     26
+    ],
+    [
+     "11-25T04:48",
+     27
+    ],
+    [
+     "11-25T20:24",
+     26
+    ],
+    [
+     "11-26T03:25",
+     20
+    ],
+    [
+     "11-27T19:50",
+     23
+    ],
+    [
+     "11-28T02:31",
+     23
+    ],
+    [
+     "11-30T23:57",
+     19
+    ],
+    [
+     "12-02T08:34",
+     58
+    ],
+    [
+     "12-03T13:10",
+     28
+    ],
+    [
+     "12-04T08:28",
+     38
+    ],
+    [
+     "12-04T19:38",
+     68
+    ],
+    [
+     "12-05T02:20",
+     75
+    ],
+    [
+     "12-05T20:05",
+     14
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Hype curve is past its peak - this is the exit half of the move, not the entry half",
+     "level": "high"
+    },
+    {
+     "text": "$100 buys 0.21 shares - needs a broker that does fractionals",
+     "level": "med"
+    },
+    {
+     "text": "Mega-cap - retail chatter doesn't move a company this big; it's here because it's popular, not because it's squeezing",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "MSTR",
+   "name": "Strategy Inc Class A",
+   "exchange": "NASDAQ",
+   "sector": "Technology",
+   "price": 70.93,
+   "pct_change": -15.53,
+   "volume": 95829527,
+   "dollar_volume": 6797188350,
+   "market_cap": 29957612275,
+   "mentions": 150,
+   "mentions_24h_ago": 116,
+   "in_apewisdom": true,
+   "upvotes": 1162,
+   "accel": 1.3,
+   "rank": 2,
+   "rank_jump": 4,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 148,
+    "stocks": 1,
+    "options": 1,
+    "StockMarket": 1,
+    "investing": 1,
+    "4chan": 12
+   },
+   "source_count": 6,
+   "posts": [],
+   "first_seen": "2026-08-13T18:09:11+00:00",
+   "first_price": 95.075,
+   "pct_since_first_seen": -25.4,
+   "shares_per_100": 1.41,
+   "rel_volume": 4.1,
+   "high_30d": 146.01,
+   "hype_score": 43,
+   "stage": "LOUD",
+   "stage_note": "Constantly discussed but not accelerating - a board favourite rather than a fresh move.",
+   "off_mention_peak": -18.0,
+   "peak_mentions": 183,
+   "series": [
+    [
+     "11-19T19:25",
+     12
+    ],
+    [
+     "11-20T01:42",
+     18
+    ],
+    [
+     "11-20T19:00",
+     34
+    ],
+    [
+     "11-21T00:45",
+     35
+    ],
+    [
+     "11-21T18:53",
+     41
+    ],
+    [
+     "11-22T00:10",
+     35
+    ],
+    [
+     "11-22T19:14",
+     19
+    ],
+    [
+     "11-23T00:38",
+     14
+    ],
+    [
+     "11-24T06:51",
+     15
+    ],
+    [
+     "11-24T21:01",
+     23
+    ],
+    [
+     "11-25T04:48",
+     22
+    ],
+    [
+     "11-25T20:24",
+     33
+    ],
+    [
+     "11-26T03:25",
+     30
+    ],
+    [
+     "11-27T19:50",
+     10
+    ],
+    [
+     "11-28T02:31",
+     11
+    ],
+    [
+     "11-28T19:43",
+     10
+    ],
+    [
+     "11-29T01:04",
+     11
+    ],
+    [
+     "11-30T23:57",
+     41
+    ],
+    [
+     "12-02T08:34",
+     22
+    ],
+    [
+     "12-03T13:10",
+     85
+    ],
+    [
+     "12-04T08:28",
+     151
+    ],
+    [
+     "12-04T19:38",
+     117
+    ],
+    [
+     "12-05T02:20",
+     183
+    ],
+    [
+     "12-05T20:05",
+     150
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Showing up on 6 separate boards at once - either real news or a coordinated push",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "LINK",
+   "name": "Interlink Electronics Inc.",
+   "exchange": "NASDAQ",
+   "sector": "Technology",
+   "price": 4.1105,
+   "pct_change": 42.73,
+   "volume": 605765,
+   "dollar_volume": 2489997,
+   "market_cap": 64754388,
+   "mentions": 11,
+   "mentions_24h_ago": 5,
+   "in_apewisdom": true,
+   "upvotes": 15,
+   "accel": 1.6,
+   "rank": 35,
+   "rank_jump": 62,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 9,
+    "stocks": 1,
+    "pennystocks": 1,
+    "Shortsqueeze": 1,
+    "options": 1,
+    "wallstreetbetsELITE": 1,
+    "SPACs": 1,
+    "StockMarket": 1,
+    "investing": 1
+   },
+   "source_count": 9,
+   "posts": [],
+   "first_seen": "2026-12-05T20:05:13+00:00",
+   "first_price": 4.1105,
+   "pct_since_first_seen": 0.0,
+   "shares_per_100": 24.33,
+   "rel_volume": 13.1,
+   "high_30d": 4.23,
+   "hype_score": 60,
+   "stage": "QUIET",
+   "stage_note": "On the board, not doing much.",
+   "off_mention_peak": 0.0,
+   "peak_mentions": 11,
+   "series": [
+    [
+     "12-05T20:05",
+     11
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Already up 43% today - you would be buying the spike",
+     "level": "high"
+    },
+    {
+     "text": "Showing up on 9 separate boards at once - either real news or a coordinated push",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "ASIC",
+   "name": "Ategrity Specialty Insurance Company Holdings",
+   "exchange": "NYSE",
+   "sector": "Finance",
+   "price": 26.14,
+   "pct_change": -1.91,
+   "volume": 49870,
+   "dollar_volume": 1303601,
+   "market_cap": 1250314992,
+   "mentions": 12,
+   "mentions_24h_ago": 3,
+   "in_apewisdom": true,
+   "upvotes": 22,
+   "accel": 2.1,
+   "rank": 31,
+   "rank_jump": 171,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 4,
+    "stocks": 7,
+    "StockMarket": 1,
+    "investing": 1,
+    "4chan": 1
+   },
+   "source_count": 5,
+   "posts": [],
+   "first_seen": "2026-12-05T20:05:13+00:00",
+   "first_price": 26.14,
+   "pct_since_first_seen": 0.0,
+   "shares_per_100": 3.83,
+   "rel_volume": 0.6,
+   "high_30d": 26.65,
+   "hype_score": 39,
+   "stage": "QUIET",
+   "stage_note": "On the board, not doing much.",
+   "off_mention_peak": 0.0,
+   "peak_mentions": 12,
+   "series": [
+    [
+     "12-05T20:05",
+     12
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Thin - under $2M traded today, easy to get stuck in",
+     "level": "high"
+    },
+    {
+     "text": "Showing up on 5 separate boards at once - either real news or a coordinated push",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "MOD",
+   "name": "Modexus Solutions Inc.",
+   "exchange": "NYSE",
+   "sector": "Consumer Discretionary",
+   "price": 148.0,
+   "pct_change": 3.45,
+   "volume": 1401425,
+   "dollar_volume": 207410900,
+   "market_cap": 7873143864,
+   "mentions": 10,
+   "mentions_24h_ago": 0,
+   "in_apewisdom": true,
+   "upvotes": 50,
+   "accel": 3.0,
+   "rank": 39,
+   "rank_jump": 960,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 8,
+    "stocks": 1
+   },
+   "source_count": 2,
+   "posts": [],
+   "first_seen": "2026-12-05T20:05:13+00:00",
+   "first_price": 148.0,
+   "pct_since_first_seen": 0.0,
+   "shares_per_100": 0.68,
+   "rel_volume": 0.6,
+   "high_30d": 148.01,
+   "hype_score": 35,
+   "stage": "QUIET",
+   "stage_note": "On the board, not doing much.",
+   "off_mention_peak": 0.0,
+   "peak_mentions": 10,
+   "series": [
+    [
+     "12-05T20:05",
+     10
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Loud on Reddit but volume is normal - talk without buying",
+     "level": "high"
+    },
+    {
+     "text": "$100 buys 0.68 shares - needs a broker that does fractionals",
+     "level": "med"
+    }
+   ]
+  },
+  {
+   "symbol": "ARR",
+   "name": "ARMOUR Residential REIT Inc.",
+   "exchange": "NYSE",
+   "sector": "Real Estate",
+   "price": 11.58,
+   "pct_change": 0.43,
+   "volume": 2712740,
+   "dollar_volume": 31413529,
+   "market_cap": 1718650564,
+   "mentions": 15,
+   "mentions_24h_ago": 20,
+   "in_apewisdom": true,
+   "upvotes": 102,
+   "accel": 0.8,
+   "rank": 24,
+   "rank_jump": 0,
+   "live_mentions": 0,
+   "sources": {
+    "wallstreetbets": 12,
+    "stocks": 1,
+    "pennystocks": 1,
+    "StockMarket": 1,
+    "investing": 1
+   },
+   "source_count": 5,
+   "posts": [],
+   "first_seen": "2026-12-04T08:28:14+00:00",
+   "first_price": 11.58,
+   "pct_since_first_seen": 0.0,
+   "shares_per_100": 8.64,
+   "rel_volume": 0.6,
+   "high_30d": 12.88,
+   "hype_score": 22,
+   "stage": "QUIET",
+   "stage_note": "On the board, not doing much.",
+   "off_mention_peak": -25.0,
+   "peak_mentions": 20,
+   "series": [
+    [
+     "12-04T08:28",
+     17
+    ],
+    [
+     "12-04T19:38",
+     20
+    ],
+    [
+     "12-05T02:20",
+     17
+    ],
+    [
+     "12-05T20:05",
+     15
+    ]
+   ],
+   "flags": [
+    {
+     "text": "Showing up on 5 separate boards at once - either real news or a coordinated push",
      "level": "med"
     }
    ]
@@ -4273,7 +3663,7 @@
    "pct_now": 0.0,
    "best": 0.0,
    "worst": 0.0,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "MSTR",
@@ -4286,7 +3676,7 @@
    "pct_now": 0.0,
    "best": 0.0,
    "worst": 0.0,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "IONQ",
@@ -4299,7 +3689,7 @@
    "pct_now": 0.0,
    "best": 0.0,
    "worst": 0.0,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": 0.0,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-12-05"
@@ -4315,7 +3705,7 @@
    "pct_now": -4.9,
    "best": 0.0,
    "worst": -4.9,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "SNOW",
@@ -4328,7 +3718,7 @@
    "pct_now": -5.0,
    "best": 0.0,
    "worst": -5.0,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": -5.0,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-12-04"
@@ -4344,7 +3734,7 @@
    "pct_now": 1.9,
    "best": 1.9,
    "worst": 0.0,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "KO",
@@ -4357,7 +3747,7 @@
    "pct_now": -1.2,
    "best": 0.0,
    "worst": -1.5,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "LAES",
@@ -4370,7 +3760,7 @@
    "pct_now": 157.3,
    "best": 157.3,
    "worst": 0.0,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": 157.3,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-12-04"
@@ -4386,7 +3776,7 @@
    "pct_now": 13.0,
    "best": 13.0,
    "worst": -0.7,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "CD",
@@ -4399,7 +3789,7 @@
    "pct_now": -18.8,
    "best": 11.7,
    "worst": -18.8,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "AMBA",
@@ -4412,7 +3802,7 @@
    "pct_now": -31.3,
    "best": 0.0,
    "worst": -50.0,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "AG",
@@ -4425,7 +3815,7 @@
    "pct_now": 16.0,
    "best": 16.0,
    "worst": -1.5,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "CIA",
@@ -4438,7 +3828,7 @@
    "pct_now": 2.5,
    "best": 4.1,
    "worst": 0.0,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": 0.3,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-11-26"
@@ -4454,7 +3844,7 @@
    "pct_now": 4.7,
    "best": 4.7,
    "worst": -0.5,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": -0.5,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-11-24"
@@ -4470,7 +3860,7 @@
    "pct_now": 17.4,
    "best": 18.1,
    "worst": -3.1,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": -3.1,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-11-25"
@@ -4486,7 +3876,7 @@
    "pct_now": 35.3,
    "best": 35.3,
    "worst": 0.0,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": 7.2,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-11-26"
@@ -4502,7 +3892,7 @@
    "pct_now": -1.8,
    "best": 9.1,
    "worst": -10.0,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "MS",
@@ -4515,7 +3905,7 @@
    "pct_now": -0.8,
    "best": 0.0,
    "worst": -5.3,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": -1.4,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-11-25"
@@ -4531,7 +3921,7 @@
    "pct_now": 11.6,
    "best": 11.6,
    "worst": -14.2,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": -10.8,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-11-30"
@@ -4547,7 +3937,7 @@
    "pct_now": 47.3,
    "best": 47.3,
    "worst": -5.3,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "SNDK",
@@ -4560,7 +3950,7 @@
    "pct_now": -86.6,
    "best": 0.0,
    "worst": -90.3,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": 0.0,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-11-21"
@@ -4576,7 +3966,7 @@
    "pct_now": -12.1,
    "best": 0.0,
    "worst": -12.8,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "PANW",
@@ -4589,7 +3979,7 @@
    "pct_now": 49.4,
    "best": 49.4,
    "worst": 0.0,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": 18.6,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-11-30"
@@ -4605,7 +3995,7 @@
    "pct_now": -6.9,
    "best": 0.0,
    "worst": -15.2,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": -15.2,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-11-21"
@@ -4621,7 +4011,7 @@
    "pct_now": 17.7,
    "best": 109.2,
    "worst": -14.2,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "SLS",
@@ -4634,7 +4024,7 @@
    "pct_now": 136.7,
    "best": 156.4,
    "worst": 0.0,
-   "last_checked": "2026-12-05T02:20:32+00:00",
+   "last_checked": "2026-12-05T20:05:13+00:00",
    "exit_pct": 156.4,
    "exit_reason": "mentions fell 45% off peak",
    "exit_date": "2026-11-18"
@@ -4650,7 +4040,7 @@
    "pct_now": -27.5,
    "best": 0.0,
    "worst": -50.7,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "SHAZ",
@@ -4663,7 +4053,7 @@
    "pct_now": 32.9,
    "best": 34.7,
    "worst": -17.0,
-   "last_checked": "2026-12-05T02:20:32+00:00"
+   "last_checked": "2026-12-05T20:05:13+00:00"
   },
   {
    "symbol": "CSCO",
